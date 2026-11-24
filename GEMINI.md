@@ -80,6 +80,7 @@ cook: "40 min"                 # optional cook time string
 | `sweet-pot-and-beet.md` | Spiced Sweet Potato & Beetroot with Chickpeas & Vegan Feta | Main | ✅ Vegan (veganised) |
 | `sweet-potato-chickpea-tagine.md` | Sweet Potato and Chickpea Tagine | Main | ✅ Vegan |
 | `tofu-satay.md` | Crispy Tofu and Vegetable Peanut Satay | Curry | ✅ Vegan |
+| `vegan-greggs-chicken-bake.md` | Vegan Greggs-Style Chicken Bakes | Main | ✅ Vegan |
 | `vegan-ratatouille-bake.md` | Vegan Ratatouille Bake | Main | ✅ Vegan |
 | `vegan-shakshuka.md` | Vegan Shakshuka | Main | ✅ Vegan |
 | `wholemeal-malted-loaf.md` | 50/50 Wholemeal and Malted Loaf | Baking | ✅ Vegan |
