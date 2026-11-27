@@ -17,9 +17,8 @@ The site was migrated from Jekyll to Astro in October 2026. Recipes live in `_re
 ## Permissions
 
 - ✅ Read any file in this project directory freely.
-- ✅ Run any `git` command **except** `git push` (do not push to upstream / origin).
+- ✅ Run any `git` command, including `git push` when explicitly requested by the user.
 - ✅ Create, edit, and delete files within the project.
-- ❌ Do not `git push` to any remote.
 
 ---
 
