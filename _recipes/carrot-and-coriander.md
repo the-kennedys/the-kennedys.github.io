@@ -5,6 +5,8 @@ date:   2025-04-17 08:51:44 +0100
 categories: recipe curry
 contents_entry: soups
 index_entry: carrot, coriander
+serves: 3
+calories: 120
 ---
 
 Take a pack of coriander, finely chop and freeze with water in an ice cube tray on the 
@@ -28,3 +30,9 @@ day of purchase. Use one third to make this soup
 - Bring to the boil, simmer for 20 minutes
 - Blend using a stick blender until smooth
 
+## Low-Carb (New Forest PCN) Adaptation
+
+> **Plan Guidance:** Carrots are a root vegetable and carry higher natural sugar than above-ground greens, placing them in the **Amber Zone**.
+
+- **Lighten the carbohydrate:** Swap half the carrots (200g) for cauliflower florets or courgette. When blended with the coriander and garlic, the soup retains its silky texture and sweetness with half the carbohydrates.
+- **Skip the roll:** Serve on its own or with a scattering of hemp seeds or toasted pine nuts.

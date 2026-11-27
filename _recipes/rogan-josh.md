@@ -6,6 +6,7 @@ categories: recipe curry
 contents_entry: curries
 index_entry: rogan, tomato
 serves: 2
+calories: 335
 ---
 
 A fantastic medium/hot curry using base gravy
@@ -37,4 +38,11 @@ From Al's Kitchen youtube channel.
 - Add salt 
 - Add meat  
 - Add tomatoes 
-- Cook for 5 minutes  
+- Cook for 5 minutes
+
+## Low-Carb (New Forest PCN) Adaptation
+
+> **Plan Guidance:** The tomato and aromatic curry base is low in starch. 
+
+- **Choose green fillings:** Make this with grilled extra-firm tofu, pan-fried tempeh, or roasted mushrooms and aubergines.
+- **Turn the white stuff green:** Serve over cauliflower rice, lightly steamed shredded savoy cabbage, or fresh baby spinach instead of white basmati rice and naan bread.

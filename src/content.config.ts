@@ -16,6 +16,7 @@ const recipes = defineCollection({
     yield: z.string().optional(),
     prep: z.string().optional(),
     cook: z.string().optional(),
+    calories: z.union([z.string(), z.number()]).optional(),
   }),
 });
 

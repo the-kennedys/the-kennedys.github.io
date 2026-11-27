@@ -6,6 +6,7 @@ categories: recipe soup
 contents_entry: soups
 index_entry: broccoli, vegan cheese, nutritional yeast, soup
 serves: 2
+calories: 170
 ---
 
 ## Ingredients ##
@@ -23,3 +24,11 @@ serves: 2
 - Simmer for 10 minutes
 - Blend with a stick blender
 - Stir in the vegan cheese (or nutritional yeast and tahini/miso) until melted and creamy
+
+## Low-Carb (New Forest PCN) Adaptation
+
+> **Plan Guidance:** This soup is already naturally **100% compliant** with the New Forest PCN Green list.
+
+- **Cruciferous power:** Broccoli is low in net carbs and packed with fibre and sulforaphane.
+- **No grain fillers:** The soup achieves its creamy body without potatoes or flour.
+- **Serving:** Garnish with roasted pumpkin seeds or toasted flaked almonds for crunch rather than croutons or bread.

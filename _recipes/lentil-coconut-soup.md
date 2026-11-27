@@ -6,6 +6,7 @@ categories: recipe soup
 contents_entry: soups
 index_entry: lentil, coconut, soup, creamy, dairy-free
 serves: 4
+calories: 400
 ---
 
 Creamy without any dairy. A warming and filling soup that comes together in under 30 minutes.
@@ -37,3 +38,10 @@ Creamy without any dairy. A warming and filling soup that comes together in unde
 - Reduce heat and simmer for 20 minutes, stirring occasionally, until the lentils are soft.
 - Blend partially (or fully) depending on your preferred texture. Season with lime juice and salt.
 - Serve topped with fresh coriander and sliced chilli.
+
+## Low-Carb (New Forest PCN) Adaptation
+
+> **Plan Guidance:** Full-fat coconut milk provides natural, satiating fats that align well with the plan, but red lentils are in the **Amber Zone**.
+
+- **Rebalance with veg:** Reduce the red lentils to 100g and add 300g of diced courgette or cauliflower florets to simmer in the coconut broth.
+- **Garnish:** Finish with toasted flaked coconut, fresh coriander, and a squeeze of lime juice.

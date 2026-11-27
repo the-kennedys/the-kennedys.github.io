@@ -8,6 +8,7 @@ index_entry: moroccan, chickpea, stew, courgette, cumin, carrot
 serves: "2–3"
 prep: "10 min"
 cook: "25 min"
+calories: 300
 ---
 
 A fragrant, lightly spiced Moroccan vegetable stew loaded with chickpeas, carrot, and courgette in a warming cumin and coriander broth. Fresh coriander and mild red chilli give it a vibrant finish without needing any added salt.
@@ -37,3 +38,10 @@ A fragrant, lightly spiced Moroccan vegetable stew loaded with chickpeas, carrot
 - Add the rinsed chickpeas and bring the stew to a boil. Reduce heat to low, cover with a lid, and simmer gently for 12–15 minutes so the carrot begins to soften.
 - Remove from the heat. Season with freshly ground black pepper and squeeze in the juice of the lemon.
 - Scatter with plenty of freshly chopped coriander and serve hot with couscous, quinoa, or warm flatbread.
+
+## Low-Carb (New Forest PCN) Adaptation
+
+> **Plan Guidance:** Aubergine, courgette, and red peppers are textbook **Green Zone** vegetables. Chickpeas are in the **Amber Zone**.
+
+- **Ditch the couscous & flatbread:** Traditional Moroccan wheat couscous rapidly spikes blood glucose. Serve this stew either in a shallow bowl on its own or over **cauliflower couscous** (raw grated cauliflower tossed with lemon juice, chopped fresh mint, and parsley).
+- **Extra protein:** Add cubes of pan-fried smoked tofu or toasted almonds for sustained fullness.

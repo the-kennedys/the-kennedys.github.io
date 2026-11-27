@@ -6,6 +6,7 @@ categories: recipe main
 contents_entry: mains
 index_entry: shakshuka, tomato, pepper, white beans, one pan
 serves: "3–4"
+calories: 280
 ---
 
 A vibrant one-pan dish. White beans replace the eggs and soak up all the spiced tomato sauce beautifully.
@@ -37,3 +38,10 @@ A vibrant one-pan dish. White beans replace the eggs and soak up all the spiced 
 - Add the drained white beans, nestling them into the sauce. Simmer for a further 5–8 minutes.
 - Taste and adjust seasoning. Scatter over fresh parsley or coriander.
 - Serve straight from the pan with plenty of crusty bread.
+
+## Low-Carb (New Forest PCN) Adaptation
+
+> **Plan Guidance:** The pepper, onion, tomato, and spice base is ideal. White beans are in the **Amber Zone**.
+
+- **Tofu & Feta Swap:** Replace one of the cans of white beans with **200g cubed firm tofu** or crumbled vegan feta to boost protein and drop carbs.
+- **Skip the crusty sourdough:** Eat with a fork directly from the skillet, or scoop up with crunchy cucumber slices, celery batons, or fresh avocado wedges.

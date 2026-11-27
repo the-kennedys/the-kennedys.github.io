@@ -6,6 +6,7 @@ categories: recipe curry
 contents_entry: curries
 index_entry: dhal, lentil, aubergine, batch cooking
 serves: 4
+calories: 345
 ---
 
 Rich, filling and perfect for batch cooking. The aubergine melts into the dhal giving it extra body.
@@ -39,3 +40,10 @@ Rich, filling and perfect for batch cooking. The aubergine melts into the dhal g
 - Stir in the fried aubergine and coconut milk (if using). Simmer for a further 5 minutes.
 - Stir in the garam masala and season with salt.
 - Serve with rice or naan, topped with fresh coriander and a squeeze of lemon.
+
+## Low-Carb (New Forest PCN) Adaptation
+
+> **Plan Guidance:** Lentils are in the **Amber Zone**—they offer good fibre and protein, but still carry a significant carbohydrate load. "Turn the white stuff green" by replacing traditional grain sides with non-starchy veg.
+
+- **Serve with greens instead of grains:** Skip basmati rice and naan bread; serve over steamed spinach, spiced cauliflower rice, or shredded stir-fried cabbage.
+- **Lower the legume ratio:** If you want a stricter low-carb version, halve the red lentils to 125g and add 300g of diced cauliflower florets or extra aubergine to simmer into the sauce.

@@ -6,6 +6,7 @@ categories: recipe curry
 contents_entry: mains
 index_entry: jamabalaya, rice, tomato
 serves: 3
+calories: 460
 ---
 
 From Bosh! More Plants, modded to half size
@@ -48,3 +49,10 @@ Before you start: you will need a large casserole or saucecen with lid.
 ## Store 
 
 Leave the jambalaya to cool and store in the fridge for up to 2 days or freeze for up to 3 months. Reheat thoroughly before serving.
+
+## Low-Carb (New Forest PCN) Adaptation
+
+> **Plan Guidance:** Traditional jambalaya combines brown rice with double beans, creating a very heavy carbohydrate load that conflicts with the New Forest PCN goals.
+
+- **The Cauliflower Rice Fix:** Omit the 125g brown rice entirely. Add an extra diced green pepper and 150g sliced mushrooms with the celery and onions. In the final 4–5 minutes of cooking, fold in **300g grated raw cauliflower rice** and simmer covered until tender.
+- **Add vegan sausage:** Slice 2 vegan sausages (e.g. Richmond meat-free) and fry them in at the start for rich Cajun comfort without the rice starch.

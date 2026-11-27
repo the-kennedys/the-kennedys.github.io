@@ -6,6 +6,7 @@ categories: recipe soup
 contents_entry: soups
 index_entry: tomato, red pepper, roasted, soup, freezer-friendly
 serves: 4
+calories: 150
 ---
 
 Simple, vibrant and freezer-friendly. Roasting the veg first gives it real depth of flavour.
@@ -31,3 +32,10 @@ Simple, vibrant and freezer-friendly. Roasting the veg first gives it real depth
 - Squeeze the roasted garlic cloves out of their skins into a blender or large pan. Add all the roasted veg and the vegetable stock.
 - Blend until smooth. Season to taste.
 - Reheat gently if needed. Serve with crusty bread and fresh basil.
+
+## Low-Carb (New Forest PCN) Adaptation
+
+> **Plan Guidance:** Roasted tomatoes and peppers are rich in lycopene and vitamin C, and have very low glycemic impact when eaten without starchy sides.
+
+- **Healthy fats & crunch:** Scatter toasted pumpkin seeds, chia seeds, or crushed walnuts on top instead of bread croutons.
+- **Creaminess:** Blend in 1–2 tablespoons of olive oil or unsweetened almond/soya cream for extra satiety.

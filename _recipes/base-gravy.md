@@ -8,6 +8,7 @@ index_entry: curry
 makes: "5 portions"
 prep: "10 minutes"
 cook: "2 hours"
+calories: 350
 ---
 
 This base gravy is a weekend job, but it makes 5 portions each of which can make 2 curries
@@ -46,4 +47,11 @@ Transcribed from Al's Kitchen Youtube Channel, this is base gravy version 1. Use
 - Blend the tinned tomatoes until smooth and place in a separate pan and simmer for 10 minutes (no lid) and add a little veg oil  
 - Add the tomato puree, paprika, coriander powder, cumin powder and turmeric to the tomatoes  
 - Simmer down for another 10 minutes (no lid)  
-- Add the tomatoes to the large pan  
+- Add the tomatoes to the large pan
+
+## Low-Carb (New Forest PCN) Adaptation
+
+> **Plan Guidance:** BIR (British Indian Restaurant) base gravy is predominantly onions, aromatics, and vegetable oil. Onions contain some natural sugars, but a single portion spread across a full curry fits well within a lower-carbohydrate target.
+
+- **Curry pairings:** Use this base gravy with green-zone proteins and veg: extra-firm pressed tofu, tempeh, mushrooms, spinach, and roasted aubergines.
+- **Ditch the rice & naan:** Serve any curries made from this base over spiced cauliflower pilau rice or shredded sautéed cabbage seeds.

@@ -8,6 +8,7 @@ index_entry: madras
 serves: 2
 prep: 5 mins
 cook: 5 mins
+calories: 320
 ---
 
 This is a wonderful strong curry, and is so simple to make
@@ -46,5 +47,11 @@ Transcribed from Al's Kitchen Youtube Channel
 
 - Add the salt 
 
-- Another spoon of base gravy, cook off and serve 
+- Another spoon of base gravy, cook off and serve
 
+## Low-Carb (New Forest PCN) Adaptation
+
+> **Plan Guidance:** The madras sauce itself is low in carbohydrates. The key is what you add to the pan and what you serve alongside it.
+
+- **Low-carb fillings:** Add cubes of pressed, pan-fried extra-firm tofu, chestnut mushrooms, or roasted aubergine chunks.
+- **Serving side:** Pair with **cauliflower rice** (dry-fried with a pinch of cumin and turmeric) or steamed savoy cabbage rather than white pilau rice or naan.

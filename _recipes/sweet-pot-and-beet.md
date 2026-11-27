@@ -8,6 +8,7 @@ index_entry: beetroot, vegan feta, sweet potato, chickpeas
 serves: "2-3"
 prep: "15 min"
 cook: "40 min"
+calories: 535
 ---
 
 Always remember that you were eating beetroot the morning after eating this, or
@@ -32,3 +33,10 @@ you will get the fright of your life
 - Heat the oven to 220C (200C fan)/425F/gas 7. Tip the olive oil, baharat, salt, garlic, sweet potato, beetroot and chickpeas into a roasting tin large enough comfortably to hold all the vegetables in one layer. Mix well to coat – the chickpeas will fall under the veg, which is fine – then roast for 30 minutes.
 - Blanch the red onion in a bowl of boiling water for a minute, then drain well. Mix in the lemon juice and sea salt, then leave to pickle for 20 minutes.
 - Once the vegetables are out of the oven, dress them with the pickled onion/lemon mix, then taste and adjust the salt as needed. Scatter the vegan feta and coriander over the top, and serve with some plant-based yoghurt alongside.
+
+## Low-Carb (New Forest PCN) Adaptation
+
+> **Plan Guidance:** Sweet potatoes and beetroots are high-sugar root vegetables, and chickpeas are an **Amber Zone** pulse.
+
+- **Lower-carb veg swap:** Replace the sweet potatoes with **butternut squash or celeriac chunks**. Both roast up sweet and caramelized with baharat spices while keeping carbs significantly lower.
+- **Balance with brassicas:** Toss in 200g of broccoli florets or whole mushrooms on the roasting tray alongside the roots. The vegan feta provides great tangy healthy fats.

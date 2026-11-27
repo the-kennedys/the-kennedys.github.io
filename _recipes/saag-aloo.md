@@ -6,6 +6,7 @@ categories: recipe curry
 contents_entry: curries
 index_entry: saag aloo, spinach, potato, dry curry
 serves: "3–4"
+calories: 250
 ---
 
 A classic dry spinach and potato curry. Great as a side dish or a main with rice or naan.
@@ -38,3 +39,10 @@ A classic dry spinach and potato curry. Great as a side dish or a main with rice
 - Add the spinach in batches, stirring until wilted.
 - Stir in the garam masala and a squeeze of lemon juice. Season with salt.
 - Serve immediately.
+
+## Low-Carb (New Forest PCN) Adaptation
+
+> **Plan Guidance:** Potatoes are one of the main "white stuff" starchy carbs that New Forest PCN asks patients to replace.
+
+- **Saag Gobi (Cauliflower):** Replace the 600g potatoes with **600g cauliflower florets**. Skip the 8-minute parboiling step; simply toss raw florets directly into the spiced oil with the onions and fry covered for 6–8 minutes until tender-crisp. Cuts carbohydrates by over 75%!
+- **Saag Tofu:** Alternatively, replace potatoes with **350g cubed extra-firm tofu**, pan-fried until golden before tossing with the spiced spinach.

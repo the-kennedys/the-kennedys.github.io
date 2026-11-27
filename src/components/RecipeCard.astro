@@ -1,5 +1,5 @@
 ---
-import { getCategoryBadge, getServings, getExcerpt, getTags } from '../utils/recipes';
+import { getCategoryBadge, getServings, getExcerpt, getTags, getCalories } from '../utils/recipes';
 
 interface Props {
   recipe: any;
@@ -8,6 +8,7 @@ interface Props {
 const { recipe } = Astro.props;
 const category = getCategoryBadge(recipe.data.contents_entry);
 const servings = getServings(recipe.data);
+const calories = getCalories(recipe.data);
 const excerpt = getExcerpt(recipe.body || '');
 const tags = getTags(recipe.data.index_entry);
 const rawCategory = (recipe.data.contents_entry || 'mains').toLowerCase();
@@ -30,17 +31,28 @@ const rawCategory = (recipe.data.contents_entry || 'mains').toLowerCase();
         {category.name}
       </span>
 
-      {servings && (
-        <span class="inline-flex items-center gap-1 text-xs font-medium text-stone-600 bg-stone-100 px-2 py-0.5 rounded-md">
-          <svg class="w-3.5 h-3.5 text-stone-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
-            <circle cx="9" cy="7" r="4"/>
-            <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
-            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
-          </svg>
-          {servings}
-        </span>
-      )}
+      <div class="flex items-center gap-1.5">
+        {servings && (
+          <span class="inline-flex items-center gap-1 text-xs font-medium text-stone-600 bg-stone-100 px-2 py-0.5 rounded-md">
+            <svg class="w-3.5 h-3.5 text-stone-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+            {servings}
+          </span>
+        )}
+
+        {calories && (
+          <span class="inline-flex items-center gap-1 text-xs font-medium text-stone-600 bg-stone-100 px-2 py-0.5 rounded-md" title="Approximate calories per portion">
+            <svg class="w-3.5 h-3.5 text-amber-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>
+            </svg>
+            {calories}
+          </span>
+        )}
+      </div>
     </div>
 
     <!-- Title -->

@@ -6,6 +6,7 @@ categories: recipe curry
 contents_entry: soups
 index_entry: spinach, cannellini
 serves: 4
+calories: 145
 ---
 
 ## Ingredients ##
@@ -27,3 +28,10 @@ serves: 4
 - Add the garlic, cumin and harissa paste, fry for one minute
 - Add the tomatoes, beans, stock, spinach, chilli and 500ml water
 - Simmer for 10 minutes
+
+## Low-Carb (New Forest PCN) Adaptation
+
+> **Plan Guidance:** Cannellini beans sit in the **Amber Zone**. Spinach, tomatoes, garlic, and cumin are unrestricted **Green Zone** ingredients.
+
+- **Rebalance the protein:** Halve the cannellini beans to 200g (or half a can) and add 150g of cubed pan-fried firm tofu or sliced chestnut mushrooms to keep the soup hearty and high-protein with fewer net carbs.
+- **Skip the bread:** Enjoy this thick soup with a spoon directly, or scatter toasted pumpkin or sunflower seeds on top for crunch instead of crusty bread.

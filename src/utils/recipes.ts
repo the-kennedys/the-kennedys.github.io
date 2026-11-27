@@ -44,6 +44,7 @@ export type RecipeMetadata = {
   yield?: string;
   prep?: string;
   cook?: string;
+  calories?: string | number;
 };
 
 export function getServings(data?: RecipeMetadata): string | null {
@@ -73,6 +74,15 @@ export function getPrepCookTime(data?: RecipeMetadata): { prep: string | null; c
     prep: formatTime('Prep', data.prep),
     cook: formatTime('Cook', data.cook),
   };
+}
+
+export function getCalories(data?: RecipeMetadata): string | null {
+  if (!data || data.calories === undefined || data.calories === null || data.calories === '') return null;
+  const c = String(data.calories).trim();
+  if (c.toLowerCase().includes('kcal') || c.toLowerCase().includes('cal')) {
+    return c;
+  }
+  return `~${c} kcal`;
 }
 
 export function getExcerpt(body: string): string {

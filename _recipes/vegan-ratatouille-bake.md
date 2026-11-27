@@ -6,6 +6,7 @@ categories: recipe main
 contents_entry: mains
 index_entry: ratatouille, aubergine, courgette, tomato, bake, french
 serves: 4
+calories: 180
 ---
 
 The ratatouille base from the existing recipe, but all vegan — no halloumi needed. The vegetables do all the talking here. Serve with crusty bread or over orzo.
@@ -36,3 +37,10 @@ The ratatouille base from the existing recipe, but all vegan — no halloumi nee
 - Add the roasted vegetables to the tomato sauce and stir to combine.
 - Transfer to the oven (or keep on the hob on low) for a further 10–15 minutes to let the flavours meld.
 - Scatter over fresh basil and serve with crusty bread, rice or orzo.
+
+## Low-Carb (New Forest PCN) Adaptation
+
+> **Plan Guidance:** 100% compliant with the New Forest PCN Green list.
+
+- **Pure Green Zone:** Packed with aubergines, courgettes, tomatoes, peppers, and extra virgin olive oil.
+- **High-protein serving:** Pair with pan-seared extra-firm tofu, tempeh, or grilled vegan sausages. Avoid serving over orzo or with crusty white bread.

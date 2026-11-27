@@ -6,6 +6,7 @@ categories: recipe main
 contents_entry: mains
 index_entry: black bean, burrito, bowl, rice, mexican, quick
 serves: "2–3"
+calories: 480
 ---
 
 A quick weeknight winner. Everything comes together in about 20 minutes and it's endlessly customisable.
@@ -38,3 +39,10 @@ A quick weeknight winner. Everything comes together in about 20 minutes and it's
 - Assemble the bowls: start with rice, then add the black beans, sliced avocado, cherry tomatoes and red onion.
 - Squeeze over lime juice, scatter with fresh coriander and add jalapeños if using.
 - Serve immediately.
+
+## Low-Carb (New Forest PCN) Adaptation
+
+> **Plan Guidance:** Standard burrito bowls are heavy on rice (the ultimate "white stuff" red-zone staple). Black beans are **Amber Zone**, while avocado, tomatoes, lime, and coriander are **Green Zone**.
+
+- **Turn the white stuff green:** Completely replace the 250g cooked rice with a generous bed of **grated raw or lightly sautéed cauliflower rice** or finely shredded romaine lettuce. This cuts out over 300 kcal of pure starch.
+- **Keep the healthy fats:** The fresh avocado provides excellent monounsaturated fats that keep you full without causing blood sugar spikes.

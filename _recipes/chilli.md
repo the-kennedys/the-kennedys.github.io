@@ -6,6 +6,7 @@ categories: recipe curry
 contents_entry: mains
 index_entry: chilli
 serves: 4
+calories: 190
 ---
 
 ## Ingredients ##
@@ -27,3 +28,11 @@ serves: 4
 - Add the lentils and aduki beans. Bring to the boil, then simmer gently for 20 minutes
 
 Serve with brown basmati rice and nachos
+
+## Low-Carb (New Forest PCN) Adaptation
+
+> **Plan Guidance:** Ditching the accompaniments transforms this dish from high carb to low carb.
+
+- **No rice or nachos:** Leave out the basmati rice and tortilla nachos completely.
+- **Serving idea:** Serve in bowls over fresh **cauliflower rice**, shredded iceberg/romaine lettuce boats, or half a roasted pepper, garnished with chopped coriander, sliced avocado, and a squeeze of lime.
+- **Soya mince option:** You can swap the tin of lentils for 100g rehydrated dried soya mince (TVP), which is exceptionally high in protein with almost zero carbs.

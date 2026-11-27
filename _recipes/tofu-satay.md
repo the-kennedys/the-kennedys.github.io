@@ -8,6 +8,7 @@ index_entry: satay, peanut, tofu, coconut, curry, stir-fry
 serves: "3–4"
 prep: "15 min"
 cook: "20 min"
+calories: 540
 ---
 
 Rich, creamy, nutty and packed with flavour. Cornflour-coated tofu gets super crispy in the pan before being tossed with crunchy veg in a glossy peanut and coconut satay sauce.
@@ -47,3 +48,11 @@ Rich, creamy, nutty and packed with flavour. Cornflour-coated tofu gets super cr
 - Stir-fry the aromatics and veg. Add the remaining ½ tbsp oil to the pan. Toss in the red pepper, carrot and mangetout/broccoli and stir-fry for 3–4 minutes until vibrant and tender-crisp. Add the garlic and ginger and fry for 1 minute until fragrant.
 - Simmer the sauce. Pour the satay sauce mixture into the pan. Bring to a gentle bubble and simmer for 3–4 minutes, stirring, until the sauce thickens and coats the back of a spoon (add a splash of water if it gets too thick).
 - Combine and serve. Return the crispy tofu to the pan and toss briefly to coat in the sauce without losing its crunch. Scatter over the spring onions, crushed peanuts and fresh coriander, and serve with rice or noodles and lime wedges.
+
+## Low-Carb (New Forest PCN) Adaptation
+
+> **Plan Guidance:** Tofu, peanut butter, coconut milk, and crunchy stir-fry veg are fantastic, filling **Green Zone** staples. Just three small tweaks make this dish completely compliant:
+
+- **Ditch the rice/noodles:** Serve over **cauliflower rice**, zucchini noodles (courgetti), or a bed of stir-fried beansprouts and shredded greens.
+- **Omit the maple syrup:** The peanut butter and coconut milk offer plenty of natural sweetness; omit the tablespoon of syrup or substitute a tiny pinch of stevia/erythritol if desired.
+- **Cornflour coating:** Pan-fry the pressed extra-firm tofu directly in sesame oil without the cornflour, or dust lightly in 1 tbsp almond flour for crunch.

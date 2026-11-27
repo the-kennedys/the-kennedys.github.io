@@ -47,7 +47,10 @@ serves: 4                      # or serves: "2–3"
 makes: "1 batard"              # alternative to serves (or yield: "5 portions")
 prep: "15 min"                 # optional prep time string
 cook: "40 min"                 # optional cook time string
+calories: 350                  # approximate calories per portion (number or string)
 ```
+
+Each recipe also includes a `## Low-Carb (New Forest PCN) Adaptation` section detailing specific plant-based swaps (e.g. cauliflower rice, courgetti, brassica/tofu swaps) following the NHS New Forest PCN guidelines.
 
 ### Current Recipes
 
