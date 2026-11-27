@@ -19,7 +19,7 @@ The site was migrated from Jekyll to Astro in October 2026. Recipes live in `_re
 - ✅ Read any file in this project directory freely.
 - ✅ Create, edit, and delete files within the project.
 - ✅ Run local `git` commands (`git status`, `git diff`, `git log`, `git add`, `git commit`).
-- ⚠️ **`git push` Policy:** Each individual `git push` requires explicit, separate confirmation from the user in chat immediately prior to execution. Never assume blanket permission or run `git push` autonomously.
+- ⚠️ **`git push` Policy:** When the user asks to "commit and push", or confirms in chat that changes can be pushed, execute the push immediately without requiring a second confirmation in chat. Never run `git push` unprompted. Run `git push origin main` as its own standalone command so the CLI's approval prefix-matching works seamlessly without repeated interactive prompts.
 
 ---
 
