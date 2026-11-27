@@ -97,7 +97,10 @@ Each recipe also includes a `## Low-Carb (New Forest PCN) Adaptation` section de
 - `src/pages/recipes/[slug].astro` — individual recipe page.
 - `src/pages/index.astro` — homepage with recipe cards.
 - `src/components/RecipeCard.astro` — recipe card component.
-- `src/content.config.ts` — Astro content collection schema for `_recipes/`.
+- `src/content.config.ts` — Astro content collection schema for `_recipes/` and `_plans/`.
+- `_plans/*.md` — weekly low-carb plant-based meal plans with schedule, shopping lists, and prep notes.
+- `src/pages/meal-plans/index.astro` — meal plans hub: active week highlight and historical archive.
+- `src/pages/meal-plans/[slug].astro` — interactive weekly meal plan with persistent supermarket checklist, table formatting, and recipe links.
 
 ---
 

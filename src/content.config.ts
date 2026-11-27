@@ -20,4 +20,15 @@ const recipes = defineCollection({
   }),
 });
 
-export const collections = { recipes };
+const plans = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './_plans' }),
+  schema: z.object({
+    title: z.string(),
+    startDate: z.string(),
+    endDate: z.string(),
+    description: z.string().optional(),
+    featured: z.boolean().optional().default(false),
+  }),
+});
+
+export const collections = { recipes, plans };

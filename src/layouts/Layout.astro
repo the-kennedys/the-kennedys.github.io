@@ -4,7 +4,7 @@ import '../styles/global.css';
 interface Props {
   title?: string;
   description?: string;
-  activeNav?: 'recipes' | 'index' | 'about';
+  activeNav?: 'recipes' | 'index' | 'plans' | 'about';
 }
 
 const {
@@ -94,6 +94,17 @@ const pageTitle = title.includes("Paul's Recipes") ? title : `${title} · Paul's
             Recipe Index
           </a>
           <a
+            href="/meal-plans"
+            class:list={[
+              "px-3.5 py-1.5 rounded-lg text-sm font-semibold transition-all",
+              activeNav === 'plans'
+                ? "bg-amber-100/80 text-amber-950 shadow-xs"
+                : "text-stone-700 hover:text-stone-900 hover:bg-stone-200/60"
+            ]}
+          >
+            Meal Plans
+          </a>
+          <a
             href="/about"
             class:list={[
               "px-3.5 py-1.5 rounded-lg text-sm font-semibold transition-all",
@@ -135,6 +146,7 @@ const pageTitle = title.includes("Paul's Recipes") ? title : `${title} · Paul's
         <div class="flex items-center gap-6 text-xs text-stone-600">
           <a href="/" class="hover:text-stone-900 transition-colors">Home</a>
           <a href="/recipe-index" class="hover:text-stone-900 transition-colors">Recipe Index</a>
+          <a href="/meal-plans" class="hover:text-stone-900 transition-colors">Meal Plans</a>
           <a href="/about" class="hover:text-stone-900 transition-colors">About</a>
           <a href="https://github.com/the-kennedys/the-kennedys.github.io" class="hover:text-stone-900 transition-colors">GitHub</a>
         </div>

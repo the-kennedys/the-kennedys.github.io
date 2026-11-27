@@ -1,0 +1,601 @@
+---
+import { getCollection, render } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+
+export async function getStaticPaths() {
+  const plans = await getCollection('plans');
+  plans.sort((a, b) => b.data.startDate.localeCompare(a.data.startDate));
+
+  return plans.map((plan, index) => {
+    const prev = index < plans.length - 1 ? plans[index + 1] : null; // older
+    const next = index > 0 ? plans[index - 1] : null; // newer
+
+    return {
+      params: { slug: plan.id },
+      props: { plan, prev, next },
+    };
+  });
+}
+
+const { plan, prev, next } = Astro.props;
+const { Content } = await render(plan);
+
+function formatDateRange(startDateStr: string, endDateStr: string) {
+  try {
+    const s = new Date(startDateStr);
+    const e = new Date(endDateStr);
+    const sFormatted = s.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
+    const eFormatted = e.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
+    return `${sFormatted} – ${eFormatted}`;
+  } catch (err) {
+    return `${startDateStr} – ${endDateStr}`;
+  }
+}
+---
+
+<Layout title={`${plan.data.title} · Weekly Meal Plan`} description={plan.data.description} activeNav="plans">
+  <div class="plan-container max-w-4xl mx-auto">
+    <!-- Breadcrumb -->
+    <nav class="mb-6 flex items-center gap-2 text-xs font-medium text-stone-600 no-print">
+      <a href="/meal-plans" class="hover:text-amber-800 transition-colors flex items-center gap-1">
+        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M19 12H5M12 19l-7-7 7-7"/>
+        </svg>
+        All Meal Plans
+      </a>
+      <span>/</span>
+      <span class="text-stone-900 font-semibold truncate max-w-[240px] sm:max-w-none">{plan.data.title}</span>
+    </nav>
+
+    <!-- Plan Header Card -->
+    <header class="bg-white rounded-3xl border border-stone-200/90 p-6 sm:p-10 mb-8 shadow-xs">
+      <div class="flex flex-wrap items-center gap-2.5 mb-4">
+        {plan.data.featured && (
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-600 text-white uppercase tracking-wider">
+            Current Week
+          </span>
+        )}
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800 border border-emerald-200/60">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+          Low-Carb NHS PCN
+        </span>
+        <span class="inline-flex items-center gap-1 text-xs font-medium text-stone-700 bg-stone-100 px-3 py-1 rounded-full border border-stone-200/60">
+          📅 {formatDateRange(plan.data.startDate, plan.data.endDate)}
+        </span>
+      </div>
+
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold font-display text-stone-900 tracking-tight leading-tight mb-3">
+        {plan.data.title}
+      </h1>
+
+      {plan.data.description && (
+        <p class="text-stone-600 text-base sm:text-lg leading-relaxed max-w-2xl">
+          {plan.data.description}
+        </p>
+      )}
+
+      <!-- Quick Action & Jump Bar -->
+      <div class="mt-6 pt-6 border-t border-stone-100 flex flex-wrap items-center justify-between gap-3 no-print">
+        <div class="flex flex-wrap items-center gap-2">
+          <!-- Print Button -->
+          <button
+            type="button"
+            onclick="window.print()"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold bg-stone-100 hover:bg-stone-200/80 text-stone-800 border border-stone-200 transition-colors cursor-pointer"
+          >
+            <svg class="w-4 h-4 text-stone-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 6 2 18 2 18 9"/>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+              <rect x="6" y="14" width="12" height="8"/>
+            </svg>
+            Print Plan
+          </button>
+
+          <!-- Screen Wake Lock Toggle -->
+          <button
+            type="button"
+            id="wake-lock-btn"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold bg-stone-100 hover:bg-stone-200/80 text-stone-800 border border-stone-200 transition-colors cursor-pointer"
+            title="Keep screen active while cooking or shopping"
+          >
+            <svg class="w-4 h-4 text-amber-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="5"/>
+              <line x1="12" y1="1" x2="12" y2="3"/>
+              <line x1="12" y1="21" x2="12" y2="23"/>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+              <line x1="1" y1="12" x2="3" y2="12"/>
+              <line x1="21" y1="12" x2="23" y2="12"/>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+            </svg>
+            <span id="wake-lock-label">Keep Screen Awake</span>
+          </button>
+        </div>
+
+        <!-- Section Shortcuts -->
+        <div class="flex items-center gap-1.5 text-xs font-medium text-stone-600">
+          <span class="text-stone-400 hidden sm:inline">Jump to:</span>
+          <a href="#weekly-meal-schedule" class="px-2.5 py-1 rounded-lg bg-stone-100 hover:bg-stone-200 text-stone-700 transition-colors">Schedule</a>
+          <a href="#shopping-list" class="px-2.5 py-1 rounded-lg bg-stone-100 hover:bg-stone-200 text-stone-700 transition-colors">Shopping</a>
+          <a href="#weekend--batch-prep-notes" class="px-2.5 py-1 rounded-lg bg-stone-100 hover:bg-stone-200 text-stone-700 transition-colors">Batch Prep</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Supermarket Shopping Tracker Floating/Sticky Control -->
+    <div id="shopping-tracker-bar" class="hidden sticky top-20 z-30 mb-6 bg-amber-50/95 backdrop-blur-md border border-amber-300/80 rounded-2xl p-3 sm:px-5 sm:py-3.5 shadow-sm no-print transition-all">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-2">
+          <span class="text-lg">🛒</span>
+          <div>
+            <div class="text-xs sm:text-sm font-bold text-amber-950">
+              Supermarket Shopping Tracker: <span id="shopping-progress-count" class="text-amber-800">0</span>
+            </div>
+            <p class="text-[11px] text-amber-800/80">Tap items to tick off in trolley. Automatically saved to this phone.</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <button
+            type="button"
+            id="toggle-hide-checked-btn"
+            class="px-2.5 py-1 text-xs font-semibold rounded-lg bg-amber-200/70 hover:bg-amber-200 text-amber-950 border border-amber-300 transition-colors cursor-pointer"
+          >
+            Show Remaining Only
+          </button>
+          <button
+            type="button"
+            id="reset-shopping-btn"
+            class="px-2.5 py-1 text-xs font-semibold rounded-lg bg-stone-100 hover:bg-stone-200 text-stone-700 border border-stone-200 transition-colors cursor-pointer"
+          >
+            Reset
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Plan Body -->
+    <main class="plan-article bg-white rounded-3xl border border-stone-200/90 p-6 sm:p-10 mb-8 shadow-xs">
+      <div id="plan-body-content" class="plan-prose">
+        <Content />
+      </div>
+    </main>
+
+    <!-- Next / Prev Pagination -->
+    {(prev || next) && (
+      <nav class="flex items-center justify-between gap-4 pt-4 border-t border-stone-200/80 no-print">
+        {prev ? (
+          <a
+            href={`/meal-plans/${prev.id}`}
+            class="flex flex-col gap-1 text-left p-4 rounded-2xl bg-white border border-stone-200/80 hover:border-amber-300 hover:shadow-xs transition-all max-w-[48%]"
+          >
+            <span class="text-xs font-semibold text-stone-500 flex items-center gap-1">
+              ← Older Plan
+            </span>
+            <span class="text-sm font-bold font-display text-stone-900 truncate">
+              {prev.data.title}
+            </span>
+          </a>
+        ) : <div></div>}
+
+        {next ? (
+          <a
+            href={`/meal-plans/${next.id}`}
+            class="flex flex-col gap-1 text-right p-4 rounded-2xl bg-white border border-stone-200/80 hover:border-amber-300 hover:shadow-xs transition-all max-w-[48%]"
+          >
+            <span class="text-xs font-semibold text-stone-500 flex items-center justify-end gap-1">
+              Newer Plan →
+            </span>
+            <span class="text-sm font-bold font-display text-stone-900 truncate">
+              {next.data.title}
+            </span>
+          </a>
+        ) : <div></div>}
+      </nav>
+    )}
+  </div>
+</Layout>
+
+<style is:global>
+  /* Base typography for meal plans */
+  .plan-prose {
+    font-size: 1rem;
+    line-height: 1.75;
+    color: #292524;
+  }
+
+  /* Headings */
+  .plan-prose h1 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #1c1917;
+    margin-top: 2.25rem;
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 2px solid #f5f0e8;
+    scroll-margin-top: 5rem;
+  }
+
+  .plan-prose h2 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: #292524;
+    margin-top: 1.75rem;
+    margin-bottom: 0.85rem;
+    scroll-margin-top: 5rem;
+  }
+
+  /* Links */
+  .plan-prose a {
+    color: #c2410c;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1.5px;
+    font-weight: 600;
+    transition: color 0.15s ease-in-out;
+  }
+
+  .plan-prose a:hover {
+    color: #9a3412;
+    text-decoration-thickness: 2px;
+  }
+
+  /* Intro paragraph */
+  .plan-prose > p:first-of-type {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #44403c;
+    background-color: #faf7f2;
+    padding: 1rem 1.25rem;
+    border-radius: 0.875rem;
+    border-left: 4px solid #d97706;
+    margin-bottom: 1.5rem;
+  }
+
+  /* Responsive Table Wrapper */
+  .plan-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 1.5rem 0 2rem;
+    border-radius: 1rem;
+    border: 1px solid #e7e5e4;
+    background: #ffffff;
+  }
+
+  .plan-prose table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: separate;
+    border-spacing: 0;
+    text-align: left;
+  }
+
+  .plan-prose th {
+    background-color: #f5f0e8;
+    color: #44403c;
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.85rem 1rem;
+    border-bottom: 2px solid #e7e5e4;
+  }
+
+  .plan-prose td {
+    padding: 0.9rem 1rem;
+    border-bottom: 1px solid #f5f0e8;
+    font-size: 0.925rem;
+    vertical-align: top;
+    line-height: 1.55;
+  }
+
+  .plan-prose tr:last-child td {
+    border-bottom: none;
+  }
+
+  .plan-prose tr:hover td {
+    background-color: #faf7f2/60;
+  }
+
+  .plan-prose td:first-child {
+    font-weight: 700;
+    color: #1c1917;
+    white-space: nowrap;
+    background-color: #faf7f2/40;
+  }
+
+  /* Standard bullet lists (Overview & Batch Prep) */
+  .plan-prose ul:not(.shopping-checklist) {
+    list-style: disc;
+    padding-left: 1.5rem;
+    margin: 1rem 0 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .plan-prose ul:not(.shopping-checklist) li {
+    line-height: 1.65;
+    color: #44403c;
+  }
+
+  /* Interactive Shopping Checklist */
+  .plan-prose ul.shopping-checklist {
+    list-style: none;
+    padding-left: 0;
+    margin: 1rem 0 1.75rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 0.5rem 0.85rem;
+  }
+
+  .plan-prose ul.shopping-checklist li {
+    position: relative;
+    padding: 0.65rem 0.85rem 0.65rem 2.5rem;
+    background-color: #faf7f2;
+    border: 1px solid #ede8e0;
+    border-radius: 0.75rem;
+    cursor: pointer;
+    user-select: none;
+    transition: all 0.15s ease-in-out;
+    font-size: 0.925rem;
+    line-height: 1.45;
+    display: flex;
+    align-items: center;
+  }
+
+  .plan-prose ul.shopping-checklist li:hover {
+    background-color: #f5f0e8;
+    border-color: #e5ded4;
+  }
+
+  /* Tickbox icon */
+  .plan-prose ul.shopping-checklist li::before {
+    content: '';
+    position: absolute;
+    left: 0.85rem;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1.15rem;
+    height: 1.15rem;
+    border-radius: 0.35rem;
+    border: 1.5px solid #a8a29e;
+    background-color: #ffffff;
+    transition: all 0.15s ease-in-out;
+  }
+
+  /* Hide raw input checkboxes from markdown renderer */
+  .plan-prose ul.shopping-checklist input[type="checkbox"] {
+    display: none;
+  }
+
+  /* Checked State */
+  .plan-prose ul.shopping-checklist li.checked {
+    background-color: #f5f5f4;
+    color: #a8a29e;
+    text-decoration: line-through;
+    border-color: #e7e5e4;
+  }
+
+  .plan-prose ul.shopping-checklist li.checked::before {
+    background-color: #059669;
+    border-color: #059669;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'%3E%3C/polyline%3E%3C/svg%3E");
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+
+  /* Hide checked items when toggle is on */
+  .hide-checked-items .plan-prose ul.shopping-checklist li.checked {
+    display: none !important;
+  }
+
+  /* Print Stylesheet */
+  @media print {
+    .plan-container {
+      max-width: 100% !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+    .plan-article, header {
+      border: none !important;
+      box-shadow: none !important;
+      padding: 0 !important;
+      margin-bottom: 1.5rem !important;
+    }
+    .plan-table-wrapper {
+      border: none !important;
+    }
+    .plan-prose ul.shopping-checklist {
+      grid-template-columns: 1fr 1fr !important;
+    }
+    .plan-prose ul.shopping-checklist li {
+      border: none !important;
+      background: transparent !important;
+      padding: 0.2rem 0.5rem 0.2rem 1.5rem !important;
+      text-decoration: none !important;
+      color: #000 !important;
+    }
+    .plan-prose ul.shopping-checklist li::before {
+      display: inline-block;
+      border: 1px solid #000 !important;
+      background: transparent !important;
+    }
+  }
+</style>
+
+<script>
+  // Enhance DOM: Wrap tables in scrollable div and identify shopping list sections
+  const contentEl = document.getElementById('plan-body-content');
+  if (contentEl) {
+    // 1. Wrap all tables in a responsive scroll wrapper
+    const tables = contentEl.querySelectorAll('table');
+    tables.forEach((table) => {
+      const wrapper = document.createElement('div');
+      wrapper.className = 'plan-table-wrapper';
+      table.parentNode?.insertBefore(wrapper, table);
+      wrapper.appendChild(table);
+    });
+
+    // 2. Add id anchor to Shopping List heading if not already present
+    const headings = contentEl.querySelectorAll('h1, h2');
+    let inShoppingSection = false;
+    headings.forEach((heading) => {
+      const text = heading.textContent?.toLowerCase() || '';
+      if (text.includes('shopping list')) {
+        heading.id = 'shopping-list';
+        inShoppingSection = true;
+      } else if (/^[1-9]\./.test(text) && !text.includes('shopping')) {
+        inShoppingSection = false;
+      }
+    });
+
+    // 3. Mark lists under shopping list section as shopping-checklist
+    let activeSectionIsShopping = false;
+    Array.from(contentEl.children).forEach((el) => {
+      if (/^H[1-2]$/i.test(el.tagName)) {
+        const text = el.textContent?.toLowerCase() || '';
+        if (text.includes('shopping list')) {
+          activeSectionIsShopping = true;
+        } else if (/^1\.|^2\.|^4\./.test(text)) {
+          activeSectionIsShopping = false;
+        }
+      } else if (el.tagName === 'UL') {
+        const hasCheckboxes = el.querySelector('input[type="checkbox"]');
+        if (activeSectionIsShopping || hasCheckboxes) {
+          el.classList.add('shopping-checklist');
+        }
+      }
+    });
+  }
+
+  // Interactive Shopping Checklist with localStorage persistence
+  const planPath = window.location.pathname;
+  const storageKey = `meal_plan_shopping_${planPath}`;
+  const shoppingItems = document.querySelectorAll('.plan-prose ul.shopping-checklist li');
+  const trackerBar = document.getElementById('shopping-tracker-bar');
+  const progressCountEl = document.getElementById('shopping-progress-count');
+  const resetBtn = document.getElementById('reset-shopping-btn');
+  const toggleHideCheckedBtn = document.getElementById('toggle-hide-checked-btn');
+
+  if (shoppingItems.length > 0) {
+    trackerBar?.classList.remove('hidden');
+
+    // Load saved checked items
+    let checkedIndices: number[] = [];
+    try {
+      const saved = localStorage.getItem(storageKey);
+      if (saved) {
+        checkedIndices = JSON.parse(saved);
+      } else {
+        // If no saved state yet, initialise from markdown defaults (items with checked input)
+        shoppingItems.forEach((li, idx) => {
+          const chk = li.querySelector('input[type="checkbox"]') as HTMLInputElement | null;
+          if (chk && chk.checked) {
+            checkedIndices.push(idx);
+          }
+        });
+      }
+    } catch (e) {
+      console.warn('Could not read saved shopping state', e);
+    }
+
+    function updateShoppingUI() {
+      shoppingItems.forEach((li, idx) => {
+        if (checkedIndices.includes(idx)) {
+          li.classList.add('checked');
+        } else {
+          li.classList.remove('checked');
+        }
+      });
+
+      if (progressCountEl) {
+        progressCountEl.textContent = `${checkedIndices.length} / ${shoppingItems.length} items`;
+      }
+
+      try {
+        localStorage.setItem(storageKey, JSON.stringify(checkedIndices));
+      } catch (e) {}
+    }
+
+    // Attach click listener to each li
+    shoppingItems.forEach((li, idx) => {
+      li.addEventListener('click', () => {
+        if (checkedIndices.includes(idx)) {
+          checkedIndices = checkedIndices.filter((i) => i !== idx);
+        } else {
+          checkedIndices.push(idx);
+        }
+        updateShoppingUI();
+      });
+    });
+
+    // Reset button
+    resetBtn?.addEventListener('click', () => {
+      if (confirm('Reset all shopping list items to unchecked?')) {
+        checkedIndices = [];
+        updateShoppingUI();
+      }
+    });
+
+    // Filter: Hide / Show Checked
+    let hideChecked = false;
+    toggleHideCheckedBtn?.addEventListener('click', () => {
+      hideChecked = !hideChecked;
+      if (hideChecked) {
+        document.body.classList.add('hide-checked-items');
+        toggleHideCheckedBtn.textContent = 'Show All Items';
+        toggleHideCheckedBtn.classList.add('bg-amber-300');
+      } else {
+        document.body.classList.remove('hide-checked-items');
+        toggleHideCheckedBtn.textContent = 'Show Remaining Only';
+        toggleHideCheckedBtn.classList.remove('bg-amber-300');
+      }
+    });
+
+    updateShoppingUI();
+  }
+
+  // Screen Wake Lock API ("Keep Screen Awake" while shopping or in kitchen)
+  const wakeLockBtn = document.getElementById('wake-lock-btn');
+  const wakeLockLabel = document.getElementById('wake-lock-label');
+  let wakeLock: any = null;
+
+  async function toggleWakeLock() {
+    if (!('wakeLock' in navigator)) {
+      alert('Screen Wake Lock is not supported on this browser.');
+      return;
+    }
+
+    try {
+      if (wakeLock === null) {
+        wakeLock = await (navigator as any).wakeLock.request('screen');
+        if (wakeLockBtn && wakeLockLabel) {
+          wakeLockBtn.classList.remove('bg-stone-100', 'text-stone-800');
+          wakeLockBtn.classList.add('bg-amber-600', 'text-white', 'border-amber-700');
+          wakeLockLabel.textContent = 'Screen Kept Awake';
+        }
+        wakeLock.addEventListener('release', () => {
+          wakeLock = null;
+          if (wakeLockBtn && wakeLockLabel) {
+            wakeLockBtn.classList.add('bg-stone-100', 'text-stone-800');
+            wakeLockBtn.classList.remove('bg-amber-600', 'text-white', 'border-amber-700');
+            wakeLockLabel.textContent = 'Keep Screen Awake';
+          }
+        });
+      } else {
+        await wakeLock.release();
+        wakeLock = null;
+      }
+    } catch (err) {
+      console.warn('Wake Lock error:', err);
+    }
+  }
+
+  wakeLockBtn?.addEventListener('click', toggleWakeLock);
+</script>
