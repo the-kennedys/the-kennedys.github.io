@@ -6,7 +6,7 @@ categories: recipe curry
 contents_entry: curries
 index_entry: jalfrezi
 serves: 2
-calories: 260
+calories: 240
 ---
 
 Transcribed from Al's Kitchen on youtube.
@@ -25,9 +25,9 @@ Transcribed from Al's Kitchen on youtube.
 - 4 green chillies sliced  
 - 1 mild red chilli  
 - 2 tbsp tomato puree  
-- 300ml base gravy 
+- 250ml–300ml [Base Gravy](/recipes/base-gravy) (approx. half a container)
 - 1/2 tsp salt  
-- “meat”  
+- 1 batch [Crispy Air-Fried Spiced Tofu](/recipes/crispy-air-fried-tofu) (or protein of choice)  
 - handful fresh coriander  
 - half tomato sliced 
 
@@ -41,7 +41,7 @@ Transcribed from Al's Kitchen on youtube.
 - Splash of water, cook down 
 - Base gravy (2 ladles) 
 - Salt 
-- Meat 
+- Add the crispy spiced tofu (or protein) 
 - Coriander 
 - Tomatoes
 

@@ -8,7 +8,7 @@ index_entry: madras
 serves: 2
 prep: 5 mins
 cook: 5 mins
-calories: 320
+calories: 295
 ---
 
 This is a wonderful strong curry, and is so simple to make
@@ -18,6 +18,7 @@ Transcribed from Al's Kitchen Youtube Channel
 # Ingredients List  
 
 - One portion [Base Gravy](/recipes/base-gravy)
+- 1 batch [Crispy Air-Fried Spiced Tofu](/recipes/crispy-air-fried-tofu) (or protein of choice)
 - 1 Tbsp Mild Madras Curry Powder  
 - 1/4 Tsp Tandoori Masala Powder  
 - 1/4 Tsp Cumin Powder  
@@ -37,7 +38,7 @@ Transcribed from Al's Kitchen Youtube Channel
 
 - Fry the garlic, add the spices (don’t overcook), add the tomato puree and a spoon of base gravy. 
 
-- Add a squirt of lemon juice, the “meat” 
+- Add a squirt of lemon juice and the crispy spiced tofu (or protein) 
 
 - Add 3 spoons of base gravy, cook until oil comes to top 
 

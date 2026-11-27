@@ -67,6 +67,7 @@ Each recipe also includes a `## Low-Carb (New Forest PCN) Adaptation` section de
 | `chana-masala.md` | Chana Masala | Curry | ✅ Vegan |
 | `chilli.md` | Chilli | Main | ✅ Vegan |
 | `chunky-leek-and-potato-soup.md` | Chunky Leek and Potato Soup | Soup | ✅ Vegan |
+| `crispy-air-fried-tofu.md` | Crispy Air-Fried Spiced Tofu | Curry | ✅ Vegan |
 | `five-spice-madras.md` | 5 Spice Madras | Curry | ✅ Vegan (uses base gravy) |
 | `jalfrezi.md` | Al's Jalfrezi | Curry | ✅ Vegan |
 | `jambalaya.md` | Big Bean Jambalaya | Main | ✅ Vegan (from Bosh!) |
