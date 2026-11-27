@@ -54,5 +54,8 @@ Leave the jambalaya to cool and store in the fridge for up to 2 days or freeze f
 
 > **Plan Guidance:** Traditional jambalaya combines brown rice with double beans, creating a very heavy carbohydrate load that conflicts with the New Forest PCN goals.
 
-- **The Cauliflower Rice Fix:** Omit the 125g brown rice entirely. Add an extra diced green pepper and 150g sliced mushrooms with the celery and onions. In the final 4–5 minutes of cooking, fold in **300g grated raw cauliflower rice** and simmer covered until tender.
-- **Add vegan sausage:** Slice 2 vegan sausages (e.g. Richmond meat-free) and fry them in at the start for rich Cajun comfort without the rice starch.
+- **Make a "Creole Bean & Veg Sauce" (Batch-Freeze Friendly):**
+  - **Omit the 125g brown rice** completely, and reduce the vegetable stock from 250ml down to **100ml**.
+  - **Rebalance the beans:** Cut the beans from two cans down to **1 can of kidney beans**, and add **200g diced vegan sausages** (e.g. Richmond meat-free) or plant-based chicken pieces into the pan with the peppers and celery.
+  - **Freezer-tub friendly:** Freeze this rich, smoky tomato, sausage, and bean sauce in your **500ml takeaway tubs**.
+  - **Serving:** When reheating, microwave or dry-fry a bag of **cauliflower rice** (or finely chopped tenderstem broccoli) and spoon the piping-hot Creole sauce over the top with a squeeze of fresh lemon and hot sauce.
