@@ -8,6 +8,8 @@ makes: "4 large bakes"
 prep: "20 min (plus cooling)"
 cook: "20–25 min"
 calories: 465
+calories_low_carb: 270
+low_carb_summary: "Baked as a crustless creamy pot pie topped with flaked almonds and nutritional yeast (or cauliflower mash) instead of puff pastry."
 ---
 
 A vegan take on the Greggs classic bakery favourite: pieces of plant-based chicken suspended in a thick, rich, savoury white sauce, wrapped in crisp puff pastry with a crumb topping. Most supermarket ready-rolled puff pastry (such as Jus-Rol) is accidentally vegan.
@@ -66,9 +68,4 @@ If using the oven or cooking in different batch sizes:
 - **Baking All 4 Fresh (Air Fryer):** Cook in batches of 2 at 180°C for 14–18 minutes (check at 12 mins; don't overcrowd so the pastry puffs evenly).
 - **Reheating if Already Baked & Frozen:** Air fryer at 160°C for 8–10 minutes, or oven at 180°C (160°C fan) for 15–18 minutes (foil loosely over top for the first 10 mins). Skip the microwave!
 
-## Low-Carb (New Forest PCN) Adaptation
-
-> **Plan Guidance:** Commercial puff pastry is made from refined white flour and fat, putting it firmly into the **Red Zone**.
-
-- **Crustless Pot Pie Variation:** Make the savoury leek and vegan chicken filling as directed (thickening with 1 tsp xanthan gum or pureed cauliflower instead of white wheat flour). Transfer the filling to an ovenproof baking dish.
-- **The Low-Carb Topping:** Instead of puff pastry, scatter the top with crushed walnuts, flaked almonds, and a sprinkle of nutritional yeast, or top with a velvety cauliflower mash and bake until golden and bubbling.
+> **Plan Guidance:** Commercial puff pastry is made from refined white flour and fat in the Red Zone. Baking the creamy chicken and leek filling as a crustless pot pie topped with flaked almonds, crushed walnuts, or cauliflower mash saves ~40g of rapid starches per bake.

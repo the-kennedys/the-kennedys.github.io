@@ -22,6 +22,11 @@
   }
 }
 
+/* Low-carb mode badges */
+html.diet-low-carb .lowcarb-badge {
+  display: inline-flex !important;
+}
+
 /* Print styling for recipes */
 @media print {
   header, footer, .no-print, nav, button {

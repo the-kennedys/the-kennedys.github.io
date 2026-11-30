@@ -9,6 +9,8 @@ serves: "3–4"
 prep: "15 min"
 cook: "20 min"
 calories: 540
+calories_low_carb: 395
+low_carb_summary: "Omits added maple syrup and cornflour coating, serving pan-seared crispy tofu and crunchy veg over cauliflower rice or courgetti."
 ---
 
 Rich, creamy, nutty and packed with flavour. Cornflour-coated tofu gets super crispy in the pan before being tossed with crunchy veg in a glossy peanut and coconut satay sauce.
@@ -49,10 +51,38 @@ Rich, creamy, nutty and packed with flavour. Cornflour-coated tofu gets super cr
 - Simmer the sauce. Pour the satay sauce mixture into the pan. Bring to a gentle bubble and simmer for 3–4 minutes, stirring, until the sauce thickens and coats the back of a spoon (add a splash of water if it gets too thick).
 - Combine and serve. Return the crispy tofu to the pan and toss briefly to coat in the sauce without losing its crunch. Scatter over the spring onions, crushed peanuts and fresh coriander, and serve with rice or noodles and lime wedges.
 
-## Low-Carb (New Forest PCN) Adaptation
+# Low-Carb Ingredients
 
-> **Plan Guidance:** Tofu, peanut butter, coconut milk, and crunchy stir-fry veg are fantastic, filling **Green Zone** staples. Just three small tweaks make this dish completely compliant:
+## Pan-Seared Tofu & Veg
+- 1 block (280g–300g) extra-firm tofu, pressed and cubed (pan-fried without starch)
+- 1 tbsp soy sauce (or tamari)
+- 2 tbsp sesame or vegetable oil
+- 1 red pepper, sliced
+- 150g tenderstem broccoli or mangetout
+- 1 courgette, spiralized or sliced into ribbons
+- 3 spring onions, sliced
 
-- **Ditch the rice/noodles:** Serve over **cauliflower rice**, zucchini noodles (courgetti), or a bed of stir-fried beansprouts and shredded greens.
-- **Omit the maple syrup:** The peanut butter and coconut milk offer plenty of natural sweetness; omit the tablespoon of syrup or substitute a tiny pinch of stevia/erythritol if desired.
-- **Cornflour coating:** Pan-fry the pressed extra-firm tofu directly in sesame oil without the cornflour, or dust lightly in 1 tbsp almond flour for crunch.
+## Low-Carb Satay Sauce (No added sugar)
+- 4 generous tbsp 100% crunchy peanut butter
+- 1 x 400ml can coconut milk
+- 2 tbsp soy sauce (or tamari)
+- 1 tbsp lime juice
+- 1 tsp sriracha or ½ tsp chilli flakes
+- 1 tsp mild curry powder
+- 2 garlic cloves, minced
+- 1 tsp fresh ginger, grated
+
+## To Serve
+- Grated cauliflower rice (lightly dry-fried) or courgetti
+- 2 tbsp roasted crushed peanuts
+- Fresh coriander and lime wedges
+
+# Low-Carb Method
+
+- **Sear the tofu:** Heat 1½ tbsp oil in a wok or pan over medium-high heat. Add the pressed cubed tofu directly (slicked with 1 tbsp soy sauce, no cornflour) and sear for 8–10 minutes until golden and crisp on all sides. Remove and set aside.
+- **Whisk the sugar-free sauce:** Whisk together peanut butter, coconut milk, soy sauce, lime juice, chilli, curry powder, garlic, and ginger with 2 tbsp water until smooth. (Coconut milk and peanuts provide plenty of natural sweetness without maple syrup).
+- **Stir-fry veg:** Add ½ tbsp oil to the pan. Toss in red pepper, tenderstem broccoli, and courgette ribbons for 3–4 minutes until tender-crisp.
+- **Simmer sauce:** Pour in the satay mixture and bubble gently for 3 minutes until thick and glossy.
+- **Serve:** Fold the seared crispy tofu back into the sauce, garnish with spring onions, crushed peanuts, and coriander, and serve over dry-fried cauliflower rice or courgetti.
+
+> **Plan Guidance:** Tofu, peanut butter, coconut milk, and green veg are fantastic Green Zone staples. Eliminating the maple syrup and cornflour, and serving over cauliflower rice or courgetti cuts ~42g net carbs per portion while retaining deep, satisfying flavour.

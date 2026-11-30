@@ -7,6 +7,8 @@ contents_entry: mains
 index_entry: ratatouille, aubergine, courgette, tomato, bake, french
 serves: 4
 calories: 180
+calories_low_carb: 180
+low_carb_summary: "100% compliant Green Zone dish packed with Mediterranean vegetables and extra virgin olive oil. Serve with pan-seared tofu instead of bread or pasta."
 ---
 
 The ratatouille base from the existing recipe, but all vegan — no halloumi needed. The vegetables do all the talking here. Serve with crusty bread or over orzo.
@@ -38,9 +40,4 @@ The ratatouille base from the existing recipe, but all vegan — no halloumi nee
 - Transfer to the oven (or keep on the hob on low) for a further 10–15 minutes to let the flavours meld.
 - Scatter over fresh basil and serve with crusty bread, rice or orzo.
 
-## Low-Carb (New Forest PCN) Adaptation
-
-> **Plan Guidance:** 100% compliant with the New Forest PCN Green list.
-
-- **Pure Green Zone:** Packed with aubergines, courgettes, tomatoes, peppers, and extra virgin olive oil.
-- **High-protein serving:** Pair with pan-seared extra-firm tofu, tempeh, or grilled vegan sausages. Avoid serving over orzo or with crusty white bread.
+> **Plan Guidance:** 100% compliant with the New Forest PCN Green list. Packed with roasted aubergines, courgettes, tomatoes, peppers, and extra virgin olive oil (<9g net carbs). Pair with pan-seared extra-firm tofu, tempeh, or grilled vegan sausages, and avoid serving over orzo or with crusty white bread.

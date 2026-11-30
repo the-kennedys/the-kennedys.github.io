@@ -7,6 +7,8 @@ contents_entry: mains
 index_entry: tagine, sweet potato, chickpea, north african, moroccan
 serves: 4
 calories: 365
+calories_low_carb: 240
+low_carb_summary: "Swaps sweet potatoes for cubed aubergine, courgette, and butternut squash; served with toasted flaked almonds instead of wheat couscous."
 ---
 
 North African inspired with warming spices. Very beginner-friendly and great for batch cooking. Serve with couscous or flatbread.
@@ -43,9 +45,4 @@ North African inspired with warming spices. Very beginner-friendly and great for
 - Season with salt and a squeeze of lemon. Top with fresh coriander.
 - Serve with couscous or flatbread.
 
-## Low-Carb (New Forest PCN) Adaptation
-
-> **Plan Guidance:** Combining sweet potato with two cans of chickpeas creates a carbohydrate-heavy meal.
-
-- **Replace the sweet potato:** Swap the sweet potato for **cubed aubergine, courgette, and butternut squash**. They absorb the cinnamon, cumin, and ginger spices wonderfully.
-- **Accompaniment:** Serve without wheat couscous or flatbreads. Instead, serve in deep bowls topped with toasted flaked almonds and freshly chopped coriander.
+> **Plan Guidance:** Combining sweet potatoes with two cans of chickpeas creates a heavy carbohydrate load. Swapping sweet potato for aubergine and courgette and serving without wheat couscous keeps carbs low while retaining all the Moroccan warmth.

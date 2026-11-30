@@ -4,9 +4,11 @@ title:  "Sausage and Bean Bake"
 date:   2025-04-17 08:51:44 +0100
 categories: recipe main
 contents_entry: mains
-index_entry: sausage, kidney beans, casserole, stew
+index_entry: sausage, kidney beans, casserole, stew, hotpot
 serves: 3
 calories: 430
+calories_low_carb: 320
+low_carb_summary: "Swapped to 1 tin of kidney beans in water + 200g chestnut mushrooms, eliminating sweetened sauces. Seasoned with cumin, coriander, and chilli for ~13g net carbs per bowl."
 ---
 
 A hearty, comforting skillet casserole. Scaling this up to 6 sausages and 2 tins of beans turns what used to be an anaemic recipe into three generous, filling portions.
@@ -34,19 +36,35 @@ A hearty, comforting skillet casserole. Scaling this up to 6 sausages and 2 tins
 
 ## Oven Alternative (Topped Bake)
 - Transfer the simmering mix into a baking dish.
-- If not eating strictly low-carb, top with thinly sliced potatoes, brush lightly with olive oil and a dot of mustard, and bake covered at 190°C for 30 minutes, removing the lid for the final 10 minutes to crisp up.
-- For a low-carb bake, top with sliced courgette rounds or a sprinkle of nutritional yeast instead of potato.
+- Top with thinly sliced potatoes, brush lightly with olive oil and a dot of mustard, and bake covered at 190°C for 30 minutes, removing the lid for the final 10 minutes to crisp up.
 
-## Low-Carb (New Forest PCN) Adaptation
+## Low-Carb Ingredients
 
-> **Plan Guidance:** Pulses (beans) sit in the **Amber Zone** ("in moderation"). Vegan sausages like Richmond Meat-Free are surprisingly low in carbohydrates (~3.5g net carbs for 2 sausages) and high in protein and fat. However, across 3 portions with 2 tins of beans, each serving delivers roughly **20–25g net carbs** from beans alone.
+* 1 large onion, roughly chopped (or 1 medium onion to keep carbs lower)
+* 3–4 cloves garlic, crushed or finely chopped
+* 1 pack vegan sausages (e.g., Richmond Meat-Free or THIS), sliced into 1cm rounds
+* 200g chestnut or button mushrooms, quartered or thickly sliced
+* 1 tin (400g) red kidney beans in water (drained and rinsed) — or black soybeans for lowest carb count
+* 1 tin (400g) chopped tomatoes
+* 1 tsp ground cumin
+* 1 tsp ground coriander
+* 1 tsp smoked paprika (optional, adds depth alongside the chilli)
+* ½–1 tsp hot chilli powder (adjust to your heat preference)
+* 1 tsp wholegrain mustard (reduced slightly so it doesn't fight the warm spices)
+* 1 tsp vegetable bouillon powder
+* 100ml water
+* 1 tbsp olive oil
 
-If you are following the strict PCN carbohydrate targets:
+## Low-Carb Method
 
-* **The 1-Tin + Veg Bulk Swap (Keeps the volume high!):**
-  - Drop to **1 tin of beans** across the 3 portions.
-  - To maintain the large meal volume, add **250g–300g of quartered chestnut mushrooms** or thick courgette half-moons in with the onions and sausages. They caramelise nicely, absorb all the savoury mustard and smoky juices, and keep each bowl massive while cutting net carbs down to ~12–14g per serving.
-* **Watch the Bean Sauce:**
-  - Standard supermarket "kidney beans in chilli sauce" or baked beans can have added sugar. For lowest carbs and low salt, use plain canned kidney or black beans and let the garlic, smoked paprika, mustard, and tomato purée provide the rich flavour.
-* **Plate with Brassicas:**
-  - Serve your portion alongside a generous mountain of steamed greens (tenderstem broccoli, shredded savoy cabbage, or kale) dressed with cold-pressed olive oil rather than mashed potato or bread.
+1. **Brown sausages and mushrooms:** Heat the olive oil in a large pan over medium-high heat and fry the onion, mushrooms, and sausage slices for 5–7 minutes, turning until the sausages are browned and the mushrooms have released their moisture and started to colour.
+2. **Bloom spices:** Turn the heat down to medium, add the garlic, cumin, coriander, hot chilli powder, and smoked paprika, and fry for 1 minute, stirring constantly so the spices bloom without burning.
+3. **Build sauce:** Stir in the drained beans, tinned chopped tomatoes, 100ml water, wholegrain mustard, and vegetable bouillon.
+4. **Simmer:** Simmer uncovered for 10 minutes until the sauce is rich, thick, and glossy. Taste and adjust salt, chilli, or black pepper before serving with steamed broccoli or greens.
+
+## Low-Carb Hotpot Alternative
+- Transfer the spiced mixture into an ovenproof casserole dish.
+- Layer thinly sliced celeriac or courgette rounds over the top.
+- Brush with melted vegan butter (or olive oil), season with a pinch of smoked paprika and salt, cover, and bake at 180°C (160°C fan) for 25–30 minutes until tender.
+
+> **Amber Zone Guidance:** Pulses (beans) sit in the New Forest PCN Amber Zone ("in moderation"). Standard recipes with 2 tins of beans deliver 20–25g net carbs per bowl; this variation cuts back to 1 tin of beans in plain water, boosting with 200g mushrooms to keep the bowl huge while cutting digestible carbs to ~12–14g per serving.

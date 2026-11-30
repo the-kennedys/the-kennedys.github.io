@@ -6,12 +6,15 @@ categories: recipe curry
 contents_entry: mains
 index_entry: chilli
 serves: 4
-calories: 190
+calories: 340
+calories_low_carb: 195
+low_carb_summary: "Served over steamed cauliflower rice or lettuce boats instead of brown basmati rice and tortilla nachos; lentils optionally swapped for high-protein soya mince."
 ---
 
 ## Ingredients ##
 
 * 1 large onion
+* 2 cloves garlic
 * 1 Tin Chopped Tomatos
 * 2 Tsp Coriander
 * 2 Tsp Cumin
@@ -19,6 +22,7 @@ calories: 190
 * 1 Tbsp Tomato Puree
 * 1 Tin Lentils, drained
 * 1 Tin Aduki Beans, drained
+* Cooked brown basmati rice and tortilla nachos to serve
 
 ## Method ##
 
@@ -26,13 +30,27 @@ calories: 190
 - Add the garlic, fry for one minute
 - Add the tomatoes, spices and tomato puree, and stir well
 - Add the lentils and aduki beans. Bring to the boil, then simmer gently for 20 minutes
+- Serve with brown basmati rice and nachos
 
-Serve with brown basmati rice and nachos
+## Low-Carb Ingredients ##
 
-## Low-Carb (New Forest PCN) Adaptation
+* 1 large onion, diced
+* 2 cloves garlic, finely chopped
+* 1 Tin Chopped Tomatos
+* 2 Tsp Coriander
+* 2 Tsp Cumin
+* 1/2 Tsp Hot Chilli Powder
+* 1 Tbsp Tomato Puree
+* 1 Tin Aduki Beans, drained
+* 100g rehydrated dried soya mince (or 1 tin lentils, drained)
+* 1 large head cauliflower, riced and steamed to serve
+* Fresh coriander, sliced avocado, and lime wedges to serve (no nachos or rice)
 
-> **Plan Guidance:** Ditching the accompaniments transforms this dish from high carb to low carb.
+## Low-Carb Method ##
 
-- **No rice or nachos:** Leave out the basmati rice and tortilla nachos completely.
-- **Serving idea:** Serve in bowls over fresh **cauliflower rice**, shredded iceberg/romaine lettuce boats, or half a roasted pepper, garnished with chopped coriander, sliced avocado, and a squeeze of lime.
-- **Soya mince option:** You can swap the tin of lentils for 100g rehydrated dried soya mince (TVP), which is exceptionally high in protein with almost zero carbs.
+1. **Fry base:** Fry the diced onion in olive oil until soft.
+2. **Add aromatics:** Add the garlic, ground coriander, cumin, hot chilli powder, and tomato purée, frying for 1 minute until fragrant.
+3. **Simmer:** Add the chopped tomatoes, drained aduki beans, and rehydrated soya mince (or drained lentils). Bring to the boil, then simmer gently for 20 minutes until thick and rich.
+4. **Serve:** Spoon over steamed cauliflower rice or crisp lettuce boats. Garnish with chopped coriander, sliced avocado, and a squeeze of lime (no rice or nachos).
+
+> **Plan Guidance:** Ditching the brown basmati rice and tortilla nachos completely, or swapping lentils for soya mince (TVP), transforms this into a high-protein, ultra low-carb meal with ~10g net carbs.

@@ -8,6 +8,8 @@ makes: "1 batard"
 prep: "25 min (plus 2.5h folds & proof)"
 cook: "40 min"
 calories: 115
+calories_low_carb: 115
+low_carb_summary: "Wheat bread is a Red Zone staple. Stick to a single thin slice with healthy fats (avocado/nut butter) or substitute with a grain-free seed loaf."
 ---
 
 A hearty, nutty everyday loaf with a great crust and soft crumb that toasts brilliantly. Note that 6g is quite a low-salt recipe—feel free to push it up to 10g if you are normal.
@@ -37,9 +39,4 @@ On the kit front, I use a mahoosive mixing bowl, an oval Dutch oven from Nuovo, 
 - Remove the lid, reduce the temperature to 200C, and bake for another 15 minutes.
 - Cool. Turn out immediately onto a wire cooling rack and leave to cool completely before slicing.
 
-## Low-Carb (New Forest PCN) Adaptation
-
-> **Plan Guidance:** Traditional grain bread (even 100% wholemeal and malted) breaks down into significant amounts of glucose during digestion and is categorized under **"The White Stuff" to avoid or strictly limit**.
-
-- **Portion awareness:** If you choose to enjoy this loaf, stick to a single thin slice (~115 kcal), toasted and topped with high-fat, blood-sugar blunting spreads like avocado, peanut butter, or extra virgin olive oil.
-- **Low-carb alternative:** When following the New Forest PCN plan strictly, bake a grain-free **seed loaf** made from whole flaxseeds, chia seeds, sunflower seeds, pumpkin seeds, and psyllium husk bound with water and baked without any wheat flour.
+> **Plan Guidance:** Traditional grain bread (even 100% wholemeal and malted) breaks down into significant amounts of glucose during digestion and is categorized under "The White Stuff" to avoid or strictly limit. If enjoying this loaf, stick to a single thin slice (~115 kcal), toasted and topped with blood-sugar blunting spreads like avocado, peanut butter, or extra virgin olive oil, or consider a grain-free seed loaf made from flax, chia, and pumpkin seeds.

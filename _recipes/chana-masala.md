@@ -7,6 +7,8 @@ contents_entry: curries
 index_entry: chickpea, chana masala, tomato, spicy
 serves: 4
 calories: 225
+calories_low_carb: 185
+low_carb_summary: "Served over spiced cauliflower pilau or fresh baby spinach instead of white basmati rice or naan; 1 tin of chickpeas replaced with roasted cauliflower florets."
 ---
 
 A classic North Indian chickpea curry. Works brilliantly with or without the base gravy.
@@ -41,9 +43,4 @@ A classic North Indian chickpea curry. Works brilliantly with or without the bas
 - Stir in the garam masala and amchur (or lemon juice). Season with salt.
 - Serve topped with fresh coriander, with rice or flatbread.
 
-## Low-Carb (New Forest PCN) Adaptation
-
-> **Plan Guidance:** Chickpeas are an **Amber Zone** pulse. While wholesome, a double portion alongside rice will elevate blood glucose.
-
-- **Skip the white rice and naan:** Serve over **spiced cauliflower pilau** or a bed of fresh steamed baby spinach.
-- **50/50 Chickpea & Cauliflower:** To reduce carb density further, replace one tin of chickpeas with bite-sized roasted cauliflower florets or paneer-style firm tofu cubes.
+> **Plan Guidance:** Chickpeas are an Amber Zone pulse. Serving over spiced cauliflower pilau or fresh baby spinach instead of white rice or naan prevents blood glucose spikes while keeping the dish deeply satisfying.

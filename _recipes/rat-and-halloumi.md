@@ -7,6 +7,8 @@ contents_entry: mains
 index_entry: ratatouille, smoked tofu, vegan halloumi
 serves: 2
 calories: 440
+calories_low_carb: 440
+low_carb_summary: "Naturally low carb: packed with Green Zone vegetables (courgettes, peppers, tomatoes, garlic) and high-protein smoked tofu."
 ---
 
 From Fast 800 Cookbook (veganised — swapped halloumi for smoked tofu or vegan halloumi)
@@ -28,10 +30,4 @@ From Fast 800 Cookbook (veganised — swapped halloumi for smoked tofu or vegan 
 - Add the garlic, basil and tomatoes. Stir in. Top with the smoked tofu (or vegan halloumi), drizzled with a little oil
 - Cook for 15 minutes
 
-## Low-Carb (New Forest PCN) Adaptation
-
-> **Plan Guidance:** This dish is already an exemplar of the New Forest PCN plan!
-
-- **Green Zone ingredients:** Aubergines, courgettes, peppers, garlic, and olive oil provide abundant fibre and polyphenols.
-- **Quality plant protein:** Smoked tofu provides complete plant protein with very low carbohydrates and good healthy fats.
-- **Serving:** Enjoy straight from the baking dish without bread, potatoes, or pasta.
+> **Plan Guidance:** Aubergines, courgettes, peppers, garlic, and olive oil provide abundant fibre and healthy fats; smoked tofu delivers complete protein with minimal carbs. Enjoy straight from the dish without bread or pasta.

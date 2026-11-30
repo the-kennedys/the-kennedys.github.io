@@ -9,6 +9,8 @@ makes: "2 portions (4 curries)"
 prep: "10 minutes"
 cook: "1.5 hours"
 calories: 290
+calories_low_carb: 290
+low_carb_summary: "Naturally low-carb foundation for British Indian Restaurant style curries. Pair with tofu or mushrooms and serve over cauliflower pilau."
 ---
 
 Scaled down to make **2 takeaway container portions** (approx. 500ml each), perfect for smaller freezer space. Each container makes 2 full curries (4 curries total). 
@@ -47,9 +49,4 @@ Transcribed and adapted from Al's Kitchen YouTube Channel. Use it with the other
 - **Combine & finish:** Pour the spiced tomato mixture into the main blended onion pot. Simmer gently together uncovered for 15–20 minutes, stirring occasionally, until rich, glossy, and fragrant.
 - **Portion & store:** Divide equally into **2 standard takeaway containers (approx. 500ml each)**. Use one fresh within 3 days and freeze the other. Each container makes 2 generous curries.
 
-## Low-Carb (New Forest PCN) Adaptation
-
-> **Plan Guidance:** BIR (British Indian Restaurant) base gravy is predominantly onions, aromatics, and vegetable oil. Onions contain some natural sugars, but a single portion spread across a full curry fits well within a lower-carbohydrate target.
-
-- **Curry pairings:** Use this base gravy with green-zone proteins and veg: extra-firm pressed tofu, tempeh, mushrooms, spinach, and roasted aubergines.
-- **Ditch the rice & naan:** Serve any curries made from this base over spiced cauliflower pilau rice or shredded sautéed cabbage seeds.
+> **Plan Guidance:** BIR (British Indian Restaurant) base gravy is predominantly onions, aromatics, and vegetable oil. A single portion spread across a full curry fits well within a lower-carbohydrate target. Use this base with green-zone proteins (pressed tofu, tempeh, mushrooms, spinach, roasted aubergines) and serve over spiced cauliflower pilau rice.

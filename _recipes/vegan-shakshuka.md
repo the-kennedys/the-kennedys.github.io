@@ -7,6 +7,8 @@ contents_entry: mains
 index_entry: shakshuka, tomato, pepper, white beans, one pan
 serves: "3–4"
 calories: 280
+calories_low_carb: 220
+low_carb_summary: "Replaces one can of beans with cubes of pan-seared tofu or crumbled vegan feta, served without bread."
 ---
 
 A vibrant one-pan dish. White beans replace the eggs and soak up all the spiced tomato sauce beautifully.
@@ -39,9 +41,28 @@ A vibrant one-pan dish. White beans replace the eggs and soak up all the spiced 
 - Taste and adjust seasoning. Scatter over fresh parsley or coriander.
 - Serve straight from the pan with plenty of crusty bread.
 
-## Low-Carb (New Forest PCN) Adaptation
+# Low-Carb Ingredients
 
-> **Plan Guidance:** The pepper, onion, tomato, and spice base is ideal. White beans are in the **Amber Zone**.
+- 1 x 400g can butter beans or cannellini beans, drained
+- 200g firm tofu, pressed and cut into 2cm cubes (or 100g crumbled vegan feta)
+- 2 tbsp olive oil
+- 1 large onion, finely sliced
+- 2 red peppers, deseeded and sliced
+- 4 garlic cloves, minced
+- 1 tsp cumin
+- 1 tsp smoked paprika
+- ½ tsp chilli flakes
+- 1 tsp ground coriander
+- 2 x 400g cans chopped tomatoes
+- 1 tbsp tomato puree
+- Fresh parsley or coriander and avocado slices to serve
 
-- **Tofu & Feta Swap:** Replace one of the cans of white beans with **200g cubed firm tofu** or crumbled vegan feta to boost protein and drop carbs.
-- **Skip the crusty sourdough:** Eat with a fork directly from the skillet, or scoop up with crunchy cucumber slices, celery batons, or fresh avocado wedges.
+# Low-Carb Method
+
+- **Sauté veg:** Heat olive oil in a wide skillet over medium heat. Cook the onion and peppers for 8–10 minutes until soft and caramelized.
+- **Bloom spices:** Stir in the minced garlic, cumin, smoked paprika, chilli flakes, and ground coriander for 1–2 minutes until fragrant.
+- **Simmer tomato base:** Add the tomato purée and tinned chopped tomatoes. Simmer gently uncovered for 10 minutes until rich and thick.
+- **Add protein & beans:** Fold in the single can of white beans along with the cubed firm tofu (or crumble vegan feta over the top). Simmer for 5–7 minutes so the flavours meld.
+- **Finish:** Scatter with fresh parsley or coriander and serve with sliced avocado or crunchy cucumber batons instead of sourdough bread.
+
+> **Plan Guidance:** The pepper, onion, tomato, and spice base is ideal. White beans are in the Amber Zone. Halving the beans and adding firm tofu or vegan feta boosts complete protein while keeping net carbs well below 18g per portion.

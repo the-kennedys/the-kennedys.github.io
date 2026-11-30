@@ -9,6 +9,8 @@ serves: 2
 prep: 5 mins
 cook: 5 mins
 calories: 295
+calories_low_carb: 295
+low_carb_summary: "Naturally low carb when served with steamed cauliflower rice and Crispy Air-Fried Tofu instead of white basmati rice or naan."
 ---
 
 This is a wonderful strong curry, and is so simple to make
@@ -50,9 +52,4 @@ Transcribed from Al's Kitchen Youtube Channel
 
 - Another spoon of base gravy, cook off and serve
 
-## Low-Carb (New Forest PCN) Adaptation
-
-> **Plan Guidance:** The madras sauce itself is low in carbohydrates. The key is what you add to the pan and what you serve alongside it.
-
-- **Low-carb fillings:** Add cubes of pressed, pan-fried extra-firm tofu, chestnut mushrooms, or roasted aubergine chunks.
-- **Serving side:** Pair with **cauliflower rice** (dry-fried with a pinch of cumin and turmeric) or steamed savoy cabbage rather than white pilau rice or naan.
+> **Plan Guidance:** The madras sauce itself is naturally very low in carbohydrates. Pair with pan-fried extra-firm tofu, chestnut mushrooms, or roasted aubergine chunks, and serve alongside cauliflower rice (dry-fried with cumin and turmeric) or steamed savoy cabbage rather than white pilau rice or naan.

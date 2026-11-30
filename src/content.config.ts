@@ -17,6 +17,8 @@ const recipes = defineCollection({
     prep: z.string().optional(),
     cook: z.string().optional(),
     calories: z.union([z.string(), z.number()]).optional(),
+    calories_low_carb: z.union([z.string(), z.number()]).optional(),
+    low_carb_summary: z.string().optional(),
   }),
 });
 

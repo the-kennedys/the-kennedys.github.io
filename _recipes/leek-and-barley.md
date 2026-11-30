@@ -4,9 +4,11 @@ title:  "Leek and Barley Risotto"
 date:   2025-04-17 08:51:44 +0100
 categories: recipe main
 contents_entry: mains
-index_entry: leek, barley, risotto, vegan feta
+index_entry: leek, barley, risotto, vegan feta, cauliflower rice
 serves: 2
 calories: 460
+calories_low_carb: 250
+low_carb_summary: "Swaps starchy pearl barley for riced cauliflower simmered gently in vegetable stock and finished with vegan feta and fresh dill."
 ---
 
 From Fast 800 (veganised)
@@ -31,9 +33,22 @@ From Fast 800 (veganised)
 - Add the leeks, cook for 5 minutes
 - Stir in the vegan parmesan (or nutritional yeast), and crumble over the vegan feta
 
-## Low-Carb (New Forest PCN) Adaptation
+# Low-Carb Ingredients
+- 1 tbsp Olive Oil
+- 1 Onion, finely chopped
+- 1 Clove Garlic, crushed
+- 350g–400g riced cauliflower
+- 1 leek, trimmed and sliced
+- 150ml vegetable stock
+- 50g vegan feta (e.g. Violife Greek White)
+- 2 tbsp nutritional yeast (or vegan parmesan)
+- Fresh dill and cracked black pepper to serve
 
-> **Plan Guidance:** Pearl barley is a cereal grain packed with starch and falls directly into the **Red Zone** for low-carb management.
+# Low-Carb Method
 
-- **Cauliflower "Risotto":** Sauté the leeks gently in olive oil as described. Instead of barley, stir in **350g–400g of riced cauliflower** along with just 150ml of vegetable stock and simmer gently for 4–5 minutes until tender-crisp.
-- **Finish with healthy fats:** Stir through the crumbled vegan feta, freshly ground black pepper, and fresh dill. You get the same rich, comforting risotto texture with a fraction of the carbs.
+- Heat olive oil in a wide pan and sauté the chopped onion and sliced leek for 5 minutes until soft and fragrant.
+- Add the garlic and cook for 1 minute.
+- Stir in the riced cauliflower and 150ml vegetable stock. Cover and simmer gently for 4–5 minutes until the cauliflower is tender-crisp.
+- Stir in nutritional yeast and crumble over the vegan feta and fresh dill. Season with black pepper and serve immediately.
+
+> **Plan Guidance:** Pearl barley is a high-starch cereal grain in the Red Zone. Swapping it for riced cauliflower provides the same comforting, creamy risotto texture while slashing net carbs by over 80%.

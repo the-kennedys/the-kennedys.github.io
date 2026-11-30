@@ -7,6 +7,8 @@ contents_entry: curries
 index_entry: jalfrezi
 serves: 2
 calories: 240
+calories_low_carb: 240
+low_carb_summary: "Naturally packed with peppers and aromatics. Pair with crispy tofu and serve with cauliflower rice or greens instead of basmati rice."
 ---
 
 Transcribed from Al's Kitchen on youtube.
@@ -45,9 +47,4 @@ Transcribed from Al's Kitchen on youtube.
 - Coriander 
 - Tomatoes
 
-## Low-Carb (New Forest PCN) Adaptation
-
-> **Plan Guidance:** Jalfrezi is one of the best curry choices on the New Forest plan because it is naturally packed with chunky green peppers and onions.
-
-- **Fill with plant protein:** Toss in pan-seared smoked tofu strips or sliced tempeh to soak up the spicy tomato and chilli sauce.
-- **Accompaniment:** Serve alongside steamed broccoli or spiced riced cauliflower instead of white basmati rice.
+> **Plan Guidance:** Jalfrezi is one of the best curry choices on the New Forest PCN plan because it is naturally packed with chunky green peppers and onions. Toss in crispy air-fried spiced tofu or pan-seared smoked tofu strips, and serve alongside steamed broccoli or spiced riced cauliflower instead of white basmati rice.

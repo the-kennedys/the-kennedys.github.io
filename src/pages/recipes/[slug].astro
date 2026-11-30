@@ -27,6 +27,7 @@ const servings = getServings(recipe.data);
 const { prep, cook } = getPrepCookTime(recipe.data);
 const calories = getCalories(recipe.data);
 const tags = getTags(recipe.data.index_entry);
+const hasLowCarb = Boolean(recipe.data.low_carb_summary || recipe.data.calories_low_carb);
 ---
 
 <Layout title={`${recipe.data.title} · Recipe`} activeNav="recipes">
@@ -83,12 +84,18 @@ const tags = getTags(recipe.data.index_entry);
         )}
 
         <!-- Calories Chip -->
-        {calories && (
+        {(calories || recipe.data.calories_low_carb) && (
           <span class="inline-flex items-center gap-1 text-xs font-medium text-stone-700 bg-stone-100 px-3 py-1 rounded-full border border-stone-200/60" title="Approximate calories per portion">
             <svg class="w-3.5 h-3.5 text-amber-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>
             </svg>
-            {calories}
+            <span
+              id="calories-chip-text"
+              data-standard={calories ? `${calories} kcal` : ''}
+              data-lowcarb={recipe.data.calories_low_carb ? `${recipe.data.calories_low_carb} kcal` : (calories ? `${calories} kcal` : '')}
+            >
+              {calories ? `${calories} kcal` : ''}
+            </span>
           </span>
         )}
       </div>
@@ -99,7 +106,7 @@ const tags = getTags(recipe.data.index_entry);
 
       <!-- Kitchen Action Bar -->
       <div class="mt-6 pt-6 border-t border-stone-100 flex flex-wrap items-center justify-between gap-3 no-print">
-        <div class="flex items-center gap-2">
+        <div class="flex flex-wrap items-center gap-2">
           <!-- Print Button -->
           <button
             type="button"
@@ -134,6 +141,31 @@ const tags = getTags(recipe.data.index_entry);
             </svg>
             <span id="wake-lock-label">Keep Screen Awake</span>
           </button>
+
+          <!-- Recipe Diet Mode Switcher (Standard | Low-Carb) -->
+          {hasLowCarb && (
+            <div
+              id="recipe-diet-switcher"
+              class="inline-flex p-0.5 rounded-xl bg-stone-100 border border-stone-200 text-xs font-semibold shadow-2xs select-none"
+              role="group"
+              aria-label="Recipe dietary version"
+            >
+              <button
+                type="button"
+                id="btn-diet-std"
+                class="px-2.5 sm:px-3 py-1.5 rounded-lg transition-all cursor-pointer bg-white text-stone-900 shadow-xs"
+              >
+                Standard
+              </button>
+              <button
+                type="button"
+                id="btn-diet-lowcarb"
+                class="px-2.5 sm:px-3 py-1.5 rounded-lg transition-all cursor-pointer text-stone-600 hover:text-stone-900"
+              >
+                🥦 Low-Carb
+              </button>
+            </div>
+          )}
         </div>
 
         <!-- Checklist progress badge -->
@@ -148,6 +180,27 @@ const tags = getTags(recipe.data.index_entry);
 
     <!-- Recipe Content Body -->
     <main class="recipe-article bg-white rounded-3xl border border-stone-200/90 p-6 sm:p-10 mb-8 shadow-xs">
+      <!-- Low-Carb Replacement Intro (Replaces standard intro in Low-Carb mode) -->
+      {(recipe.data.low_carb_summary || recipe.data.calories_low_carb) && (
+        <div
+          data-version="lowcarb"
+          class="recipe-intro-lowcarb mb-6"
+        >
+          <div class="flex items-start gap-3">
+            <span class="text-xl shrink-0">🥦</span>
+            <div class="flex-1">
+              <div class="flex items-center gap-2 mb-1">
+                <span class="font-bold font-display text-emerald-900 text-base">Low-Carb Adaptation (New Forest PCN)</span>
+                <span class="px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider bg-emerald-200/80 text-emerald-900 rounded-md">Active</span>
+              </div>
+              <p class="text-xs sm:text-sm text-emerald-900/90 leading-relaxed m-0!">
+                {recipe.data.low_carb_summary || "Low-carb plant-based version active with adapted ingredients and reduced digestible carbohydrates."}
+              </p>
+            </div>
+          </div>
+        </div>
+      )}
+
       <div id="recipe-body-content" class="recipe-prose">
         <Content />
       </div>
@@ -265,6 +318,21 @@ const tags = getTags(recipe.data.index_entry);
     margin-bottom: 1.5rem;
   }
 
+  /* Low-carb replacement intro card */
+  .recipe-intro-lowcarb {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #14532d;
+    background-color: #f0fdf4;
+    padding: 1rem 1.25rem;
+    border-radius: 0.875rem;
+    border-left: 4px solid #16a34a;
+    border-top: 1px solid #dcfce7;
+    border-right: 1px solid #dcfce7;
+    border-bottom: 1px solid #dcfce7;
+    margin-bottom: 1.5rem;
+  }
+
   /* Low-carb callouts and general blockquotes */
   .recipe-prose blockquote {
     background-color: #f0fdf4;
@@ -343,6 +411,14 @@ const tags = getTags(recipe.data.index_entry);
     background-size: 70%;
     background-repeat: no-repeat;
     background-position: center;
+  }
+
+  /* Dual-mode visibility rules */
+  html.diet-low-carb [data-version="standard"] {
+    display: none !important;
+  }
+  html:not(.diet-low-carb) [data-version="lowcarb"] {
+    display: none !important;
   }
 
   /* Regular bulleted lists in method / notes / other sections */
@@ -432,88 +508,204 @@ const tags = getTags(recipe.data.index_entry);
 </style>
 
 <script>
-  // Identify ingredients vs other lists in recipe-prose
+  // 1. Identify ingredients (Standard vs Low-Carb) and method sections
   const proseEl = document.getElementById('recipe-body-content');
+
   if (proseEl) {
-    let currentSection = 'ingredients'; // default initial list before any heading is ingredients
+    const headings = Array.from(proseEl.querySelectorAll('h1, h2, h3, h4, h5, h6'));
+    const hasLowCarbIngredients = headings.some((h) => {
+      const t = h.textContent?.toLowerCase() || '';
+      return t.includes('low-carb ingredient') || t.includes('low carb ingredient');
+    });
+    const hasLowCarbMethod = headings.some((h) => {
+      const t = h.textContent?.toLowerCase() || '';
+      return t.includes('low-carb method') || t.includes('low carb method');
+    });
+
+    const hasLowCarbAdaptation = hasLowCarbIngredients || Boolean(document.querySelector('.recipe-intro-lowcarb'));
+    let currentVersion: 'standard' | 'lowcarb' | 'shared' = hasLowCarbAdaptation ? 'standard' : 'shared';
+    let currentSectionType: 'intro' | 'ingredients' | 'method' | 'other' = 'intro';
+
     Array.from(proseEl.children).forEach((el) => {
       if (/^H[1-6]$/i.test(el.tagName)) {
         const text = el.textContent?.trim().toLowerCase() || '';
-        if (text.includes('ingredient')) {
-          currentSection = 'ingredients';
+        if (text.includes('low-carb ingredient') || text.includes('low carb ingredient')) {
+          currentVersion = 'lowcarb';
+          currentSectionType = 'ingredients';
+          el.setAttribute('data-version', 'lowcarb');
+        } else if (text.includes('ingredient')) {
+          currentVersion = hasLowCarbIngredients ? 'standard' : 'shared';
+          currentSectionType = 'ingredients';
+          if (hasLowCarbIngredients) el.setAttribute('data-version', 'standard');
+        } else if (text.includes('low-carb method') || text.includes('low carb method')) {
+          currentVersion = 'lowcarb';
+          currentSectionType = 'method';
+          el.setAttribute('data-version', 'lowcarb');
         } else if (text.includes('method') || text.includes('direction') || text.includes('instruction') || text.includes('step')) {
-          currentSection = 'method';
+          currentVersion = hasLowCarbMethod ? 'standard' : 'shared';
+          currentSectionType = 'method';
+          if (hasLowCarbMethod) el.setAttribute('data-version', 'standard');
+        } else if (text.includes('low-carb') || text.includes('low carb')) {
+          currentVersion = 'lowcarb';
+          currentSectionType = 'other';
+          el.setAttribute('data-version', 'lowcarb');
+        } else if (text.includes('oven alternative') || text.includes('topped bake')) {
+          currentVersion = 'standard';
+          currentSectionType = 'other';
+          el.setAttribute('data-version', 'standard');
         } else {
-          currentSection = 'other';
+          currentVersion = 'shared';
+          currentSectionType = 'other';
         }
-      } else if (el.tagName === 'UL') {
-        if (currentSection === 'ingredients') {
-          el.classList.add('ingredients-checklist');
-        } else {
-          el.classList.add('method-list');
+      } else {
+        if (currentVersion === 'lowcarb') {
+          el.setAttribute('data-version', 'lowcarb');
+        } else if (currentVersion === 'standard') {
+          el.setAttribute('data-version', 'standard');
+        }
+
+        if (el.tagName === 'UL') {
+          if (currentSectionType === 'ingredients') {
+            el.classList.add('ingredients-checklist');
+          } else {
+            el.classList.add('method-list');
+          }
         }
       }
     });
   }
 
-  // Ingredients Tap-to-Checklist Feature
-  const recipeId = window.location.pathname;
-  const storageKey = `recipe_checked_${recipeId}`;
-  const ingredientsList = document.querySelectorAll('.recipe-prose ul.ingredients-checklist li');
-  const trackerEl = document.getElementById('checklist-tracker');
-  const countEl = document.getElementById('checklist-count');
-  const resetChecklistBtn = document.getElementById('reset-checklist');
+  // 2. UI Sync with Global Diet Mode
+  const caloriesChipText = document.getElementById('calories-chip-text');
+  const btnDietStd = document.getElementById('btn-diet-std');
+  const btnDietLowCarb = document.getElementById('btn-diet-lowcarb');
 
-  if (ingredientsList.length > 0) {
-    trackerEl?.classList.remove('hidden');
-
-    // Load saved checklist from session
-    let checkedIndices: number[] = [];
-    try {
-      const saved = sessionStorage.getItem(storageKey);
-      if (saved) checkedIndices = JSON.parse(saved);
-    } catch (e) {}
-
-    function updateChecklistUI() {
-      ingredientsList.forEach((li, idx) => {
-        if (checkedIndices.includes(idx)) {
-          li.classList.add('checked');
-        } else {
-          li.classList.remove('checked');
-        }
-      });
-
-      if (countEl) {
-        countEl.textContent = `${checkedIndices.length} / ${ingredientsList.length}`;
-      }
-
-      try {
-        sessionStorage.setItem(storageKey, JSON.stringify(checkedIndices));
-      } catch (e) {}
+  function syncRecipeModeUI(isLowCarb: boolean) {
+    if (caloriesChipText) {
+      const targetVal = isLowCarb ? (caloriesChipText.dataset.lowcarb || caloriesChipText.dataset.standard) : caloriesChipText.dataset.standard;
+      if (targetVal) caloriesChipText.textContent = targetVal;
     }
 
-    // Attach click events to each ingredient item
-    ingredientsList.forEach((li, idx) => {
-      li.addEventListener('click', () => {
-        if (checkedIndices.includes(idx)) {
-          checkedIndices = checkedIndices.filter((i) => i !== idx);
-        } else {
-          checkedIndices.push(idx);
-        }
-        updateChecklistUI();
-      });
-    });
-
-    // Reset checklist handler
-    resetChecklistBtn?.addEventListener('click', () => {
-      checkedIndices = [];
-      updateChecklistUI();
-    });
+    if (btnDietStd && btnDietLowCarb) {
+      if (isLowCarb) {
+        btnDietStd.className = "px-2.5 sm:px-3 py-1.5 rounded-lg transition-all cursor-pointer text-stone-600 hover:text-stone-900";
+        btnDietLowCarb.className = "px-2.5 sm:px-3 py-1.5 rounded-lg transition-all cursor-pointer bg-emerald-600 text-white font-bold shadow-xs";
+      } else {
+        btnDietStd.className = "px-2.5 sm:px-3 py-1.5 rounded-lg transition-all cursor-pointer bg-white text-stone-900 font-bold shadow-xs";
+        btnDietLowCarb.className = "px-2.5 sm:px-3 py-1.5 rounded-lg transition-all cursor-pointer text-stone-600 hover:text-stone-900";
+      }
+    }
 
     updateChecklistUI();
   }
 
-  // Screen Wake Lock API ("Keep Screen Awake" while cooking)
+  function setDietMode(isLowCarb: boolean) {
+    if (isLowCarb) {
+      document.documentElement.classList.add('diet-low-carb');
+    } else {
+      document.documentElement.classList.remove('diet-low-carb');
+    }
+    try {
+      localStorage.setItem('pk_recipe_diet_mode', isLowCarb ? 'low-carb' : 'standard');
+    } catch (e) {}
+    syncRecipeModeUI(isLowCarb);
+    window.dispatchEvent(new CustomEvent('dietModeChange', { detail: { isLowCarb } }));
+  }
+
+  btnDietStd?.addEventListener('click', () => setDietMode(false));
+  btnDietLowCarb?.addEventListener('click', () => setDietMode(true));
+
+  window.addEventListener('dietModeChange', (e: any) => {
+    const isLowCarb = e.detail?.isLowCarb ?? document.documentElement.classList.contains('diet-low-carb');
+    syncRecipeModeUI(isLowCarb);
+  });
+
+  // 3. Ingredients Tap-to-Checklist Feature
+  const recipeId = window.location.pathname;
+  const trackerEl = document.getElementById('checklist-tracker');
+  const countEl = document.getElementById('checklist-count');
+  const resetChecklistBtn = document.getElementById('reset-checklist');
+
+  function getActiveIngredients(): HTMLElement[] {
+    const lists = Array.from(document.querySelectorAll<HTMLUListElement>('.recipe-prose ul.ingredients-checklist'));
+    const activeList = lists.find((ul) => {
+      return window.getComputedStyle(ul).display !== 'none';
+    }) || lists[0];
+    return activeList ? Array.from(activeList.querySelectorAll<HTMLLIElement>('li')) : [];
+  }
+
+  function getStorageKey(): string {
+    const isLowCarb = document.documentElement.classList.contains('diet-low-carb');
+    return `recipe_checked_${recipeId}_${isLowCarb ? 'lowcarb' : 'std'}`;
+  }
+
+  function updateChecklistUI() {
+    const activeItems = getActiveIngredients();
+    if (activeItems.length === 0) {
+      trackerEl?.classList.add('hidden');
+      return;
+    }
+    trackerEl?.classList.remove('hidden');
+
+    let checkedIndices: number[] = [];
+    try {
+      const saved = sessionStorage.getItem(getStorageKey());
+      if (saved) checkedIndices = JSON.parse(saved);
+    } catch (e) {}
+
+    activeItems.forEach((li, idx) => {
+      if (checkedIndices.includes(idx)) {
+        li.classList.add('checked');
+      } else {
+        li.classList.remove('checked');
+      }
+    });
+
+    if (countEl) {
+      countEl.textContent = `${checkedIndices.length} / ${activeItems.length}`;
+    }
+  }
+
+  // Attach click listener to all ingredients across both lists
+  document.querySelectorAll<HTMLLIElement>('.recipe-prose ul.ingredients-checklist li').forEach((li) => {
+    li.addEventListener('click', () => {
+      const activeItems = getActiveIngredients();
+      const idx = activeItems.indexOf(li);
+      if (idx === -1) return;
+
+      const key = getStorageKey();
+      let checkedIndices: number[] = [];
+      try {
+        const saved = sessionStorage.getItem(key);
+        if (saved) checkedIndices = JSON.parse(saved);
+      } catch (e) {}
+
+      if (checkedIndices.includes(idx)) {
+        checkedIndices = checkedIndices.filter((i) => i !== idx);
+      } else {
+        checkedIndices.push(idx);
+      }
+
+      try {
+        sessionStorage.setItem(key, JSON.stringify(checkedIndices));
+      } catch (e) {}
+
+      updateChecklistUI();
+    });
+  });
+
+  resetChecklistBtn?.addEventListener('click', () => {
+    try {
+      sessionStorage.removeItem(getStorageKey());
+    } catch (e) {}
+    updateChecklistUI();
+  });
+
+  // Initial sync
+  const initialLowCarb = document.documentElement.classList.contains('diet-low-carb');
+  syncRecipeModeUI(initialLowCarb);
+
+  // 4. Screen Wake Lock API ("Keep Screen Awake" while cooking)
   const wakeLockBtn = document.getElementById('wake-lock-btn');
   const wakeLockLabel = document.getElementById('wake-lock-label');
   let wakeLock: any = null;

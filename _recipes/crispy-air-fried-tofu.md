@@ -9,6 +9,8 @@ serves: 2
 prep: "5 min (plus pressing)"
 cook: "14 min"
 calories: 175
+calories_low_carb: 175
+low_carb_summary: "Exemplary Green Zone protein staple. Zero cornflour, crusted with savoury nutritional yeast and toasted Indian spices (<2g net carbs)."
 ---
 
 The go-to plant-based protein for British Indian Restaurant (BIR) curries. Well-pressed tofu cubes are lightly slicked with oil and dusted with nutritional yeast, cumin, coriander, and turmeric, then air-fried until golden, blistered, and chewy.
@@ -35,10 +37,4 @@ Because it uses nutritional yeast rather than cornflour, it delivers a deeply sa
 - **Shake halfway:** At the 7-minute mark, give the basket a firm shake to flip and redistribute the cubes for even crisping.
 - **Use in curry:** Add the hot, crispy cubes directly into your simmering curry (such as [5 Spice Madras](/recipes/five-spice-madras), [Al's Jalfrezi](/recipes/jalfrezi), or [Al's Rogan Josh](/recipes/rogan-josh)) during the **final 60 seconds of cooking**, or divide the crispy cubes into bowls and ladle the piping-hot curry sauce straight over the top.
 
-## Low-Carb (New Forest PCN) Adaptation
-
-> **Plan Guidance:** An exemplary **Green Zone** protein staple. Provides complete plant-based protein and healthy fats with virtually zero impact on blood glucose.
-
-- **Zero-starch crust:** Replacing traditional cornflour with nutritional yeast completely avoids refined "white stuff" carbohydrates while boosting B vitamins and savoury umami depth.
-- **Low salt by design:** Relies on toasted spices and nutritional yeast rather than added salt.
-- **Versatility:** Aside from curries, these crispy cubes are brilliant tossed through stir-fries, folded into salads, or served as a high-protein topping for [Saag Aloo](/recipes/saag-aloo) (making *Saag Tofu*).
+> **Plan Guidance:** An exemplary Green Zone protein staple. Provides complete plant-based protein and healthy fats with virtually zero impact on blood glucose (<2g net carbs). Replacing traditional cornflour with nutritional yeast completely avoids refined starches while boosting savoury umami depth. Low salt by design.
