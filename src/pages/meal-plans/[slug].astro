@@ -344,8 +344,16 @@ function formatDateRange(startDateStr: string, endDateStr: string) {
     transition: all 0.15s ease-in-out;
     font-size: 0.925rem;
     line-height: 1.45;
-    display: flex;
-    align-items: center;
+    display: block;
+    align-content: center;
+  }
+
+  .plan-prose ul.shopping-checklist li em {
+    color: #78716c;
+  }
+
+  .plan-prose ul.shopping-checklist li.checked em {
+    color: #a8a29e;
   }
 
   .plan-prose ul.shopping-checklist li:hover {
