@@ -45,11 +45,11 @@ Rich, creamy, nutty and packed with flavour. Cornflour-coated tofu gets super cr
 
 # Method
 
-- Crisp the tofu. Toss the cubed tofu with the 1 tbsp soy sauce, then sprinkle over the cornflour and toss gently until evenly coated. Heat 1½ tbsp oil in a large wok or frying pan over medium-high heat. Fry the tofu for 8–10 minutes, turning regularly, until golden and crispy on all sides. Remove to a plate and set aside.
-- Whisk the satay sauce. While the tofu cooks, whisk together the peanut butter, coconut milk, soy sauce, maple syrup, lime juice, sriracha (or chilli) and curry powder in a jug or bowl until smooth.
-- Stir-fry the aromatics and veg. Add the remaining ½ tbsp oil to the pan. Toss in the red pepper, carrot and mangetout/broccoli and stir-fry for 3–4 minutes until vibrant and tender-crisp. Add the garlic and ginger and fry for 1 minute until fragrant.
-- Simmer the sauce. Pour the satay sauce mixture into the pan. Bring to a gentle bubble and simmer for 3–4 minutes, stirring, until the sauce thickens and coats the back of a spoon (add a splash of water if it gets too thick).
-- Combine and serve. Return the crispy tofu to the pan and toss briefly to coat in the sauce without losing its crunch. Scatter over the spring onions, crushed peanuts and fresh coriander, and serve with rice or noodles and lime wedges.
+1. **Crisp the tofu:** Toss the cubed tofu with the 1 tbsp soy sauce, then sprinkle over the cornflour and toss gently until evenly coated. Heat 1½ tbsp oil in a large wok or frying pan over medium-high heat. Fry the tofu for 8–10 minutes, turning regularly, until golden and crispy on all sides. Remove to a plate and set aside.
+2. **Whisk the satay sauce:** While the tofu cooks, whisk together the peanut butter, coconut milk, soy sauce, maple syrup, lime juice, sriracha (or chilli) and curry powder in a jug or bowl until smooth.
+3. **Stir-fry the aromatics and veg:** Add the remaining ½ tbsp oil to the pan. Toss in the red pepper, carrot and mangetout/broccoli and stir-fry for 3–4 minutes until vibrant and tender-crisp. Add the garlic and ginger and fry for 1 minute until fragrant.
+4. **Simmer the sauce:** Pour the satay sauce mixture into the pan. Bring to a gentle bubble and simmer for 3–4 minutes, stirring, until the sauce thickens and coats the back of a spoon (add a splash of water if it gets too thick).
+5. **Combine and serve:** Return the crispy tofu to the pan and toss briefly to coat in the sauce without losing its crunch. Scatter over the spring onions, crushed peanuts and fresh coriander, and serve with rice or noodles and lime wedges.
 
 # Low-Carb Ingredients
 
@@ -79,10 +79,10 @@ Rich, creamy, nutty and packed with flavour. Cornflour-coated tofu gets super cr
 
 # Low-Carb Method
 
-- **Sear the tofu:** Heat 1½ tbsp oil in a wok or pan over medium-high heat. Add the pressed cubed tofu directly (slicked with 1 tbsp soy sauce, no cornflour) and sear for 8–10 minutes until golden and crisp on all sides. Remove and set aside.
-- **Whisk the sugar-free sauce:** Whisk together peanut butter, coconut milk, soy sauce, lime juice, chilli, curry powder, garlic, and ginger with 2 tbsp water until smooth. (Coconut milk and peanuts provide plenty of natural sweetness without maple syrup).
-- **Stir-fry veg:** Add ½ tbsp oil to the pan. Toss in red pepper, tenderstem broccoli, and courgette ribbons for 3–4 minutes until tender-crisp.
-- **Simmer sauce:** Pour in the satay mixture and bubble gently for 3 minutes until thick and glossy.
-- **Serve:** Fold the seared crispy tofu back into the sauce, garnish with spring onions, crushed peanuts, and coriander, and serve over dry-fried cauliflower rice or courgetti.
+1. **Sear the tofu:** Heat 1½ tbsp oil in a wok or pan over medium-high heat. Add the pressed cubed tofu directly (slicked with 1 tbsp soy sauce, no cornflour) and sear for 8–10 minutes until golden and crisp on all sides. Remove and set aside.
+2. **Whisk the sugar-free sauce:** Whisk together peanut butter, coconut milk, soy sauce, lime juice, chilli, curry powder, garlic, and ginger with 2 tbsp water until smooth. (Coconut milk and peanuts provide plenty of natural sweetness without maple syrup).
+3. **Stir-fry veg:** Add ½ tbsp oil to the pan. Toss in red pepper, tenderstem broccoli, and courgette ribbons for 3–4 minutes until tender-crisp.
+4. **Simmer sauce:** Pour in the satay mixture and bubble gently for 3 minutes until thick and glossy.
+5. **Serve:** Fold the seared crispy tofu back into the sauce, garnish with spring onions, crushed peanuts, and coriander, and serve over dry-fried cauliflower rice or courgetti.
 
 > **Plan Guidance:** Tofu, peanut butter, coconut milk, and green veg are fantastic Green Zone staples. Eliminating the maple syrup and cornflour, and serving over cauliflower rice or courgetti cuts ~42g net carbs per portion while retaining deep, satisfying flavour.

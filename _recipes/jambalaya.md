@@ -45,10 +45,6 @@ Before you start: you will need a large casserole or saucepan with lid.
 - Simmer jambalaya. Tip the canned tomatoes, vegetable stock, and canned beans into the pan, Stir thoroughly, scraping the bottom of the pan to make sure nothing is sticking. Bring to the boil then turn the heat down to low, cover with the lid, and simmer gently for about 15 minutes. Try not to stir the rice while it's cooking or it may turn mushy. Check the rice about halfway through and if it looks dry add a small splash of hot water, then quickly put the lid back on and continue to cook. Test a grain of rice to check it's cooked, then, ready, leave to sit for 5 minutes. Gently fluff up the jambalaya with a fork, then taste and season with salt, if needed.
 - Assemble and serve. Cut the lemon into wedges and chop some parsley leaves. Serve the jambalaya in bowls with the lemon wedges for squeezing over. Scatter over the parsley and add a few dashes of hot sauce for a Louisiana-style kick. Finish with a topping of "chicken" strips, if you like.
 
-## Store 
-
-Leave the jambalaya to cool and store in the fridge for up to 2 days or freeze for up to 3 months. Reheat thoroughly before serving.
-
 # Low-Carb Ingredients
 
 - 1 large onion, diced
@@ -79,3 +75,7 @@ Leave the jambalaya to cool and store in the fridge for up to 2 days or freeze f
 4. **Assemble and serve:** Spoon piping hot over steamed or dry-fried cauliflower rice. Cut the lemon into wedges and serve with fresh parsley and a few dashes of hot sauce for a Louisiana kick. (Freeze extra portions in 500ml takeaway tubs).
 
 > **Plan Guidance:** Traditional jambalaya combines brown rice with double beans. Replacing rice with cauliflower rice and reducing to 1 can of beans cuts digestible carbs from ~65g down to ~18g per portion while keeping the meal hearty and batch-friendly.
+
+# Store
+
+Leave the jambalaya to cool and store in the fridge for up to 2 days or freeze for up to 3 months. Reheat thoroughly before serving.

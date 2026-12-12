@@ -26,6 +26,7 @@ const category = getCategoryBadge(recipe.data.contents_entry);
 const servings = getServings(recipe.data);
 const { prep, cook } = getPrepCookTime(recipe.data);
 const calories = getCalories(recipe.data);
+const lowCarbCalories = recipe.data.calories_low_carb ? getCalories({ calories: recipe.data.calories_low_carb }) : null;
 const tags = getTags(recipe.data.index_entry);
 const hasLowCarb = Boolean(recipe.data.low_carb_summary || recipe.data.calories_low_carb);
 ---
@@ -91,10 +92,10 @@ const hasLowCarb = Boolean(recipe.data.low_carb_summary || recipe.data.calories_
             </svg>
             <span
               id="calories-chip-text"
-              data-standard={calories ? `${calories} kcal` : ''}
-              data-lowcarb={recipe.data.calories_low_carb ? `${recipe.data.calories_low_carb} kcal` : (calories ? `${calories} kcal` : '')}
+              data-standard={calories || ''}
+              data-lowcarb={lowCarbCalories || calories || ''}
             >
-              {calories ? `${calories} kcal` : ''}
+              {calories || ''}
             </span>
           </span>
         )}
@@ -525,37 +526,54 @@ const hasLowCarb = Boolean(recipe.data.low_carb_summary || recipe.data.calories_
     const hasLowCarbAdaptation = hasLowCarbIngredients || Boolean(document.querySelector('.recipe-intro-lowcarb'));
     let currentVersion: 'standard' | 'lowcarb' | 'shared' = hasLowCarbAdaptation ? 'standard' : 'shared';
     let currentSectionType: 'intro' | 'ingredients' | 'method' | 'other' = 'intro';
+    let currentSectionLevel = 0;
 
     Array.from(proseEl.children).forEach((el) => {
       if (/^H[1-6]$/i.test(el.tagName)) {
+        const level = parseInt(el.tagName.substring(1), 10);
         const text = el.textContent?.trim().toLowerCase() || '';
-        if (text.includes('low-carb ingredient') || text.includes('low carb ingredient')) {
+
+        if (currentSectionLevel > 0 && level > currentSectionLevel) {
+          // Subheading inside an active top-level section: inherit version & section type
+          if (currentVersion === 'lowcarb') {
+            el.setAttribute('data-version', 'lowcarb');
+          } else if (currentVersion === 'standard') {
+            el.setAttribute('data-version', 'standard');
+          }
+        } else if (text.includes('low-carb ingredient') || text.includes('low carb ingredient')) {
           currentVersion = 'lowcarb';
           currentSectionType = 'ingredients';
+          currentSectionLevel = level;
           el.setAttribute('data-version', 'lowcarb');
         } else if (text.includes('ingredient')) {
           currentVersion = hasLowCarbIngredients ? 'standard' : 'shared';
           currentSectionType = 'ingredients';
+          currentSectionLevel = level;
           if (hasLowCarbIngredients) el.setAttribute('data-version', 'standard');
         } else if (text.includes('low-carb method') || text.includes('low carb method')) {
           currentVersion = 'lowcarb';
           currentSectionType = 'method';
+          currentSectionLevel = level;
           el.setAttribute('data-version', 'lowcarb');
         } else if (text.includes('method') || text.includes('direction') || text.includes('instruction') || text.includes('step')) {
           currentVersion = hasLowCarbMethod ? 'standard' : 'shared';
           currentSectionType = 'method';
+          currentSectionLevel = level;
           if (hasLowCarbMethod) el.setAttribute('data-version', 'standard');
         } else if (text.includes('low-carb') || text.includes('low carb')) {
           currentVersion = 'lowcarb';
           currentSectionType = 'other';
+          currentSectionLevel = level;
           el.setAttribute('data-version', 'lowcarb');
         } else if (text.includes('oven alternative') || text.includes('topped bake')) {
           currentVersion = 'standard';
           currentSectionType = 'other';
+          currentSectionLevel = level;
           el.setAttribute('data-version', 'standard');
         } else {
           currentVersion = 'shared';
           currentSectionType = 'other';
+          currentSectionLevel = level;
         }
       } else {
         if (currentVersion === 'lowcarb') {
@@ -628,10 +646,9 @@ const hasLowCarb = Boolean(recipe.data.low_carb_summary || recipe.data.calories_
 
   function getActiveIngredients(): HTMLElement[] {
     const lists = Array.from(document.querySelectorAll<HTMLUListElement>('.recipe-prose ul.ingredients-checklist'));
-    const activeList = lists.find((ul) => {
-      return window.getComputedStyle(ul).display !== 'none';
-    }) || lists[0];
-    return activeList ? Array.from(activeList.querySelectorAll<HTMLLIElement>('li')) : [];
+    const visibleLists = lists.filter((ul) => window.getComputedStyle(ul).display !== 'none');
+    const targetLists = visibleLists.length > 0 ? visibleLists : lists;
+    return targetLists.flatMap((ul) => Array.from(ul.querySelectorAll<HTMLLIElement>('li')));
   }
 
   function getStorageKey(): string {

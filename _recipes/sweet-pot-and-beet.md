@@ -16,6 +16,8 @@ low_carb_summary: "Replaces high-sugar sweet potatoes with roasted butternut squ
 Always remember that you were eating beetroot the morning after eating this, or
 you will get the fright of your life
 
+# Ingredients
+
 - 2 tbsp olive oil
 - 3 generous tsp baharat
 - 1 tsp sea salt flakes
