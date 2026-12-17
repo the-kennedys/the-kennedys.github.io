@@ -84,6 +84,9 @@ Each recipe also includes a `## Low-Carb (New Forest PCN) Adaptation` section de
 | `sausage-and-bean.md` | Sausage and Bean Bake | Main | ✅ Vegan (veganised) |
 | `sweet-pot-and-beet.md` | Spiced Sweet Potato & Beetroot with Chickpeas & Vegan Feta | Main | ✅ Vegan (veganised) |
 | `sweet-potato-chickpea-tagine.md` | Sweet Potato and Chickpea Tagine | Main | ✅ Vegan |
+| `thai-green-curry.md` | Thai Green Curry | Curry | ✅ Vegan |
+| `thai-massaman-curry.md` | Thai Massaman Curry | Curry | ✅ Vegan |
+| `thai-red-curry.md` | Thai Red Curry | Curry | ✅ Vegan |
 | `tofu-satay.md` | Crispy Tofu and Vegetable Peanut Satay | Curry | ✅ Vegan |
 | `vegan-greggs-chicken-bake.md` | Vegan Greggs-Style Chicken Bakes | Main | ✅ Vegan |
 | `vegan-ratatouille-bake.md` | Vegan Ratatouille Bake | Main | ✅ Vegan |
