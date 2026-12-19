@@ -91,6 +91,7 @@ Each recipe also includes a `## Low-Carb (New Forest PCN) Adaptation` section de
 | `vegan-greggs-chicken-bake.md` | Vegan Greggs-Style Chicken Bakes | Main | ✅ Vegan |
 | `vegan-ratatouille-bake.md` | Vegan Ratatouille Bake | Main | ✅ Vegan |
 | `vegan-shakshuka.md` | Vegan Shakshuka | Main | ✅ Vegan |
+| `vegan-wellington.md` | Vegan Wellington | Main | ✅ Vegan |
 | `wholemeal-malted-loaf.md` | 50/50 Wholemeal and Malted Loaf | Baking | ✅ Vegan |
 
 ---
