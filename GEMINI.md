@@ -70,6 +70,7 @@ Each recipe also includes a `## Low-Carb (New Forest PCN) Adaptation` section de
 | `chunky-leek-and-potato-soup.md` | Chunky Leek and Potato Soup | Soup | ✅ Vegan |
 | `crispy-air-fried-tofu.md` | Crispy Air-Fried Spiced Tofu | Curry | ✅ Vegan |
 | `five-spice-madras.md` | 5 Spice Madras | Curry | ✅ Vegan (uses base gravy) |
+| `jackfruit-guinness-stew.md` | Jackfruit & Guinness Stew | Main | ✅ Vegan |
 | `jalfrezi.md` | Al's Jalfrezi | Curry | ✅ Vegan |
 | `jambalaya.md` | Big Bean Jambalaya | Main | ✅ Vegan (from Bosh!) |
 | `leek-and-barley.md` | Leek and Barley Risotto | Main | ✅ Vegan (veganised) |
